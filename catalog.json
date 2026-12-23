@@ -1,0 +1,207 @@
+{
+ "version": "0f01406c1de6",
+ "accounts": [
+  {
+   "username": "madar.akhbar",
+   "displayName": "مدار الأخبار",
+   "bio": "حساب تجريبي · أخبار الفضاء باختصار 🛰️"
+  },
+  {
+   "username": "nashrat.fada",
+   "displayName": "نشرة الفضاء",
+   "bio": "حساب تجريبي · ما الجديد فوق الغلاف الجوي 📰"
+  },
+  {
+   "username": "rihlat.qamar",
+   "displayName": "رحلة القمر",
+   "bio": "حساب تجريبي · العودة إلى القمر خطوة بخطوة 🌙"
+  },
+  {
+   "username": "kuwaykibat",
+   "displayName": "كويكبات",
+   "bio": "حساب تجريبي · صخور قديمة تحكي قصة النظام الشمسي ☄️"
+  },
+  {
+   "username": "an.alshams",
+   "displayName": "عن الشمس",
+   "bio": "حساب تجريبي · أقرب نجم إلينا ☀️"
+  },
+  {
+   "username": "taqs.alard",
+   "displayName": "طقس الأرض",
+   "bio": "حساب تجريبي · الأمطار والعواصف من الأقمار الصناعية 🌧️"
+  },
+  {
+   "username": "munakh.bebasata",
+   "displayName": "مناخ ببساطة",
+   "bio": "حساب تجريبي · أرقام المناخ بدون تعقيد 🌡️"
+  },
+  {
+   "username": "awasef",
+   "displayName": "عواصف",
+   "bio": "حساب تجريبي · علم الأعاصير 🌀"
+  },
+  {
+   "username": "tabaqat.ozone",
+   "displayName": "طبقة الأوزون",
+   "bio": "حساب تجريبي · درع الأرض 🛡️"
+  },
+  {
+   "username": "kimya.alwan",
+   "displayName": "كيمياء الألوان",
+   "bio": "حساب تجريبي · تفاعلات تغيّر لونها 🧪"
+  },
+  {
+   "username": "maghnatis",
+   "displayName": "مغناطيس",
+   "bio": "حساب تجريبي · فيزياء للمدارس 🧲"
+  },
+  {
+   "username": "harara.haraka",
+   "displayName": "حرارة وحركة",
+   "bio": "حساب تجريبي · عندما تتحول الحرارة إلى حركة 🔥"
+  },
+  {
+   "username": "kharaet.fadaa",
+   "displayName": "خرائط الفضاء",
+   "bio": "حساب تجريبي · خرائط لعوالم أخرى 🗺️"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nasa-roman-space-telescope-plaque-install",
+   "account": "nashrat.fada",
+   "video": "videos/nasa-roman-space-telescope-plaque-install.mp4",
+   "thumbnail": "thumbnails/nasa-roman-space-telescope-plaque-install.jpg",
+   "caption": "27 يوليو 2026: تركيب لوحة تذكارية على تلسكوب رومان، وفيها بطاقة ذاكرة تحمل أكثر من 1.35 مليون اسم من أنحاء العالم 💾 #تلسكوب_رومان #أخبار_الفضاء\nالمصدر: NASA",
+   "durationMs": 33133,
+   "createdAt": 1797991200000
+  },
+  {
+   "id": "nasa-roman-space-telescope-arrives-at-ksc",
+   "account": "madar.akhbar",
+   "video": "videos/nasa-roman-space-telescope-arrives-at-ksc.mp4",
+   "thumbnail": "thumbnails/nasa-roman-space-telescope-arrives-at-ksc.jpg",
+   "caption": "21 يونيو 2026: تلسكوب رومان يصل إلى مركز كينيدي في فلوريدا على متن البارجة بيغاسوس 🚢 #تلسكوب_رومان #أخبار_الفضاء\nالمصدر: NASA",
+   "durationMs": 24500,
+   "createdAt": 1797919200000
+  },
+  {
+   "id": "wm-chemical-traffic-light",
+   "account": "kimya.alwan",
+   "video": "videos/wm-chemical-traffic-light.mp4",
+   "thumbnail": "thumbnails/wm-chemical-traffic-light.jpg",
+   "caption": "إشارة المرور الكيميائية: محلول واحد يمر بأكثر من لون 🚦 #كيمياء #تجارب\nالمصدر: Brian Bennett (CC BY 3.0) – Wikimedia Commons",
+   "durationMs": 56030,
+   "createdAt": 1797847200000
+  },
+  {
+   "id": "nasa-nasa-marshall-fires-up-motor-to-prepare-for-moon-l",
+   "account": "rihlat.qamar",
+   "video": "videos/nasa-nasa-marshall-fires-up-motor-to-prepare-for-moon-l.mp4",
+   "thumbnail": "thumbnails/nasa-nasa-marshall-fires-up-motor-to-prepare-for-moon-l.jpg",
+   "caption": "اختبار محرك هجين في مركز مارشال، أبريل 2025. شُغّل 30 مرة استعدادًا لمهمات الهبوط على القمر 🔥 #أرتميس #أخبار_الفضاء\nالمصدر: NASA",
+   "durationMs": 15933,
+   "createdAt": 1797732000000
+  },
+  {
+   "id": "wm-attraction-and-repulsion-of-magnets",
+   "account": "maghnatis",
+   "video": "videos/wm-attraction-and-repulsion-of-magnets.mp4",
+   "thumbnail": "thumbnails/wm-attraction-and-repulsion-of-magnets.jpg",
+   "caption": "متى يتجاذب المغناطيسان ومتى يتنافران؟ 🧲 #مغناطيس #فيزياء\nالمصدر: Blender IITB (CC BY 3.0) – Wikimedia Commons",
+   "durationMs": 25977,
+   "createdAt": 1797674400000
+  },
+  {
+   "id": "nasa-nasa-s-psyche-mission-to-a-metal-rich-asteroid-tea",
+   "account": "kuwaykibat",
+   "video": "videos/nasa-nasa-s-psyche-mission-to-a-metal-rich-asteroid-tea.mp4",
+   "thumbnail": "thumbnails/nasa-nasa-s-psyche-mission-to-a-metal-rich-asteroid-tea.jpg",
+   "caption": "لماذا تذهب ناسا إلى الكويكب سايكي؟ لأنه قد يكون جزءًا من باطن غني بالمعادن لجرم شبيه بنواة كوكب 🪐 (إعلان المهمة، 2023) #كويكبات #علوم\nالمصدر: NASA/JPL-Caltech",
+   "durationMs": 45100,
+   "createdAt": 1797660000000
+  },
+  {
+   "id": "nasa-sls-built-to-explore-020922-v5-0077",
+   "account": "rihlat.qamar",
+   "video": "videos/nasa-sls-built-to-explore-020922-v5-0077.mp4",
+   "thumbnail": "thumbnails/nasa-sls-built-to-explore-020922-v5-0077.jpg",
+   "caption": "صاروخ SLS الذي بُني لإرسال البشر إلى القمر وما بعده 🌙 (فيديو من فبراير 2022) #أرتميس #صواريخ\nالمصدر: NASA",
+   "durationMs": 30144,
+   "createdAt": 1797588000000
+  },
+  {
+   "id": "wm-2023-ozone-hole-update",
+   "account": "tabaqat.ozone",
+   "video": "videos/wm-2023-ozone-hole-update.mp4",
+   "thumbnail": "thumbnails/wm-2023-ozone-hole-update.jpg",
+   "caption": "ثقب الأوزون فوق القطب الجنوبي بلغ 26 مليون كم² في 21 سبتمبر 2023، وهو في المرتبة 16 من حيث الحجم منذ 1979 🛡️ (بدون صوت) #أوزون #مناخ\nالمصدر: NASA Goddard",
+   "durationMs": 34868,
+   "createdAt": 1797559200000
+  },
+  {
+   "id": "nasa-scientists-uncover-origins-of-dynamic-jets-on-sun",
+   "account": "an.alshams",
+   "video": "videos/nasa-scientists-uncover-origins-of-dynamic-jets-on-sun.mp4",
+   "thumbnail": "thumbnails/nasa-scientists-uncover-origins-of-dynamic-jets-on-sun.jpg",
+   "caption": "نفاثات على سطح الشمس كما رصدها القمر IRIS. قد يصل عددها إلى 10 ملايين في اللحظة الواحدة ☀️ (بدون صوت) #الشمس #علوم\nالمصدر: NASA",
+   "durationMs": 9600,
+   "createdAt": 1797501600000
+  },
+  {
+   "id": "wm-bimetal-coil-reacts-to-lighter",
+   "account": "harara.haraka",
+   "video": "videos/wm-bimetal-coil-reacts-to-lighter.mp4",
+   "thumbnail": "thumbnails/wm-bimetal-coil-reacts-to-lighter.jpg",
+   "caption": "ملف ثنائي المعدن من ميزان حرارة: ينفتح مع لهب الولاعة ثم يعود عندما تبتعد 🔥 #فيزياء #تجارب\nالمصدر: Hustvedt (CC BY-SA 3.0) – Wikimedia Commons",
+   "durationMs": 32567,
+   "createdAt": 1797444000000
+  },
+  {
+   "id": "nasa-scientists-uncover-origins-of-dynamic-jets-on-sun--2",
+   "account": "an.alshams",
+   "video": "videos/nasa-scientists-uncover-origins-of-dynamic-jets-on-sun--2.mp4",
+   "thumbnail": "thumbnails/nasa-scientists-uncover-origins-of-dynamic-jets-on-sun--2.jpg",
+   "caption": "نفاثات الشمس نفسها من مرصد SDO. تندفع بسرعة تصل إلى 60 ميلًا في الثانية قبل أن تنهار ☀️ (بدون صوت) #الشمس #علوم\nالمصدر: NASA",
+   "durationMs": 16700,
+   "createdAt": 1797415200000
+  },
+  {
+   "id": "nasa-record-breaking-climate-trends-2016-rising-tempera",
+   "account": "munakh.bebasata",
+   "video": "videos/nasa-record-breaking-climate-trends-2016-rising-tempera.mp4",
+   "thumbnail": "thumbnails/nasa-record-breaking-climate-trends-2016-rising-tempera.jpg",
+   "caption": "من الأرشيف، 2016: كل شهر من الأشهر الستة الأولى كان الأدفأ عالميًا مقارنة بمثيله منذ 1880 🌡️ (بدون صوت) #مناخ #أرشيف\nالمصدر: NASA",
+   "durationMs": 47367,
+   "createdAt": 1797386400000
+  },
+  {
+   "id": "nasa-osiris-rex-asteroid-bennu-sample-site-finalists",
+   "account": "kharaet.fadaa",
+   "video": "videos/nasa-osiris-rex-asteroid-bennu-sample-site-finalists.mp4",
+   "thumbnail": "thumbnails/nasa-osiris-rex-asteroid-bennu-sample-site-finalists.jpg",
+   "caption": "أربعة مواقع مرشّحة لأخذ عينة من الكويكب بينو، وكلها تحمل أسماء طيور موجودة في مصر 🐦 (2019، بدون صوت) #بينو #خرائط\nالمصدر: NASA",
+   "durationMs": 23000,
+   "createdAt": 1797372000000
+  },
+  {
+   "id": "nasa-nasa-calculates-matthew-s-heavy-rains-close-up",
+   "account": "taqs.alard",
+   "video": "videos/nasa-nasa-calculates-matthew-s-heavy-rains-close-up.mp4",
+   "thumbnail": "thumbnails/nasa-nasa-calculates-matthew-s-heavy-rains-close-up.jpg",
+   "caption": "من الأرشيف، 2016: تقدير أمطار الإعصار ماثيو خلال سبعة أيام من بيانات الأقمار الصناعية 🌧️ (بدون صوت) #أعاصير #أرشيف\nالمصدر: NASA",
+   "durationMs": 26167,
+   "createdAt": 1797357600000
+  },
+  {
+   "id": "nasa-ten-year-gap-in-major-hurricanes-continues-drought",
+   "account": "awasef",
+   "video": "videos/nasa-ten-year-gap-in-major-hurricanes-continues-drought.mp4",
+   "thumbnail": "thumbnails/nasa-ten-year-gap-in-major-hurricanes-continues-drought.jpg",
+   "caption": "من الأرشيف، مايو 2016: عشر سنوات دون وصول إعصار كبير إلى اليابسة الأمريكية، وهي فجوة تحدث مرة كل 270 سنة وفق دراسة لناسا 🌀 (بدون صوت) #أعاصير #أرشيف\nالمصدر: NASA",
+   "durationMs": 54000,
+   "createdAt": 1797343200000
+  }
+ ]
+}

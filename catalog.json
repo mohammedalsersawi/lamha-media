@@ -1,5 +1,5 @@
 {
- "version": "0f01406c1de6",
+ "version": "622527cf7806",
  "accounts": [
   {
    "username": "madar.akhbar",
@@ -17,9 +17,59 @@
    "bio": "حساب تجريبي · العودة إلى القمر خطوة بخطوة 🌙"
   },
   {
+   "username": "ayn.telescope",
+   "displayName": "عين التلسكوب",
+   "bio": "حساب تجريبي · الكون بعيون التلسكوبات 🔭"
+  },
+  {
+   "username": "ajniha.tayaran",
+   "displayName": "أجنحة",
+   "bio": "حساب تجريبي · طيران وتقنيات جوية ✈️"
+  },
+  {
+   "username": "yawmiyat.raed",
+   "displayName": "يوميات رائد فضاء",
+   "bio": "حساب تجريبي · الحياة والعمل على المحطة الدولية 👩‍🚀"
+  },
+  {
+   "username": "asilat.kawn",
+   "displayName": "أسئلة كونية",
+   "bio": "حساب تجريبي · سؤال كبير وجواب قصير 🌌"
+  },
+  {
    "username": "kuwaykibat",
    "displayName": "كويكبات",
    "bio": "حساب تجريبي · صخور قديمة تحكي قصة النظام الشمسي ☄️"
+  },
+  {
+   "username": "rased.samaa",
+   "displayName": "راصد السماء",
+   "bio": "حساب تجريبي · ما الذي يمر قرب الأرض؟ 🌠"
+  },
+  {
+   "username": "yawmiyat.bennu",
+   "displayName": "يوميات بينو",
+   "bio": "حساب تجريبي · قصة كويكب واحد 🪨"
+  },
+  {
+   "username": "layl.mirrikh",
+   "displayName": "ليل المريخ",
+   "bio": "حساب تجريبي · الكوكب الأحمر عن قرب 🔴"
+  },
+  {
+   "username": "robotat.bahr",
+   "displayName": "روبوتات",
+   "bio": "حساب تجريبي · آلات تستكشف بدلًا عنا 🤖"
+  },
+  {
+   "username": "jism.fadaa",
+   "displayName": "الجسم في الفضاء",
+   "bio": "حساب تجريبي · ماذا يحدث لأجسامنا هناك؟ 🫀"
+  },
+  {
+   "username": "mazraat.fadaa",
+   "displayName": "مزرعة الفضاء",
+   "bio": "حساب تجريبي · نباتات تنمو خارج الأرض 🌶️"
   },
   {
    "username": "an.alshams",
@@ -43,8 +93,13 @@
   },
   {
    "username": "tabaqat.ozone",
-   "displayName": "طبقة الأوزون",
-   "bio": "حساب تجريبي · درع الأرض 🛡️"
+   "displayName": "الأوزون والجليد",
+   "bio": "حساب تجريبي · أخبار القطب الجنوبي 🛡️"
+  },
+  {
+   "username": "handasat.sawarikh",
+   "displayName": "هندسة الصواريخ",
+   "bio": "حساب تجريبي · كيف تُبنى الصواريخ 🚀"
   },
   {
    "username": "kimya.alwan",
@@ -52,9 +107,39 @@
    "bio": "حساب تجريبي · تفاعلات تغيّر لونها 🧪"
   },
   {
+   "username": "maadan.ghalium",
+   "displayName": "معدن الغاليوم",
+   "bio": "حساب تجريبي · معدن يذوب في اليد 💧"
+  },
+  {
+   "username": "mukhtabar.saghir",
+   "displayName": "المختبر الصغير",
+   "bio": "حساب تجريبي · ظواهر بسيطة وتفسيرها 🫧"
+  },
+  {
+   "username": "tafaul",
+   "displayName": "تفاعل",
+   "bio": "حساب تجريبي · تجارب للمشاهدة فقط ⚠️"
+  },
+  {
+   "username": "hadiqat.kimya",
+   "displayName": "حديقة الكيمياء",
+   "bio": "حساب تجريبي · بلورات وأشكال غريبة 🌱"
+  },
+  {
    "username": "maghnatis",
    "displayName": "مغناطيس",
    "bio": "حساب تجريبي · فيزياء للمدارس 🧲"
+  },
+  {
+   "username": "dharra",
+   "displayName": "ذرّة",
+   "bio": "حساب تجريبي · العالم الأصغر ⚛️"
+  },
+  {
+   "username": "maaden",
+   "displayName": "معادن",
+   "bio": "حساب تجريبي · معادن بسلوك غير متوقع 🔩"
   },
   {
    "username": "harara.haraka",
@@ -65,17 +150,355 @@
    "username": "kharaet.fadaa",
    "displayName": "خرائط الفضاء",
    "bio": "حساب تجريبي · خرائط لعوالم أخرى 🗺️"
+  },
+  {
+   "username": "yawm.artemis",
+   "displayName": "رحلة أرتميس 2",
+   "bio": "حساب تجريبي · الطريق إلى القمر لحظة بلحظة 🚀"
+  },
+  {
+   "username": "awdat.artemis",
+   "displayName": "العودة إلى الأرض",
+   "bio": "حساب تجريبي · كيف يعود الرواد بسلام 🪂"
+  },
+  {
+   "username": "qumrat.orion",
+   "displayName": "داخل أوريون",
+   "bio": "حساب تجريبي · من مقصورة القيادة 🧑‍✈️"
+  },
+  {
+   "username": "masar.qamar",
+   "displayName": "مسار القمر",
+   "bio": "حساب تجريبي · خرائط الرحلة ومراحلها 🌗"
+  },
+  {
+   "username": "mujaz.fadaa",
+   "displayName": "موجز الفضاء",
+   "bio": "حساب تجريبي · أخبار قصيرة كل أسبوع 🗞️"
+  },
+  {
+   "username": "hayat.mahatta",
+   "displayName": "الحياة على المحطة",
+   "bio": "حساب تجريبي · يوم عادي في مكان غير عادي 🛰️"
+  },
+  {
+   "username": "jaleed.qutb",
+   "displayName": "جليد القطبين",
+   "bio": "حساب تجريبي · ما الذي يحدث للجليد؟ 🧊"
+  },
+  {
+   "username": "taqniya.nas",
+   "displayName": "تقنية للناس",
+   "bio": "حساب تجريبي · أبحاث تخدم حياتنا اليومية 🛠️"
+  },
+  {
+   "username": "qamar.europa",
+   "displayName": "قمر أوروبا",
+   "bio": "حساب تجريبي · محيط تحت الجليد حول المشتري 🌊"
+  },
+  {
+   "username": "sath.mirrikh",
+   "displayName": "على سطح المريخ",
+   "bio": "حساب تجريبي · لحظات تاريخية من الكوكب الأحمر 🚁"
+  },
+  {
+   "username": "aswat.mirrikh",
+   "displayName": "أصوات المريخ",
+   "bio": "حساب تجريبي · ضع السماعات واستمع 🎧"
+  },
+  {
+   "username": "ikhtibarat",
+   "displayName": "اختبارات",
+   "bio": "حساب تجريبي · نجرّب على الأرض أولًا 💦"
+  },
+  {
+   "username": "kawakib.baeeda",
+   "displayName": "كواكب بعيدة",
+   "bio": "حساب تجريبي · عوالم في أطراف الخريطة 🪐"
+  },
+  {
+   "username": "tasadum.nujum",
+   "displayName": "تصادمات كونية",
+   "bio": "حساب تجريبي · عندما تلتقي النجوم والمجرات 💥"
+  },
+  {
+   "username": "jeeran.shams",
+   "displayName": "جيران الشمس",
+   "bio": "حساب تجريبي · عطارد والمذنبات ☄️"
+  },
+  {
+   "username": "nazra.madar",
+   "displayName": "نظرة من المدار",
+   "bio": "حساب تجريبي · ما تراه الأقمار الصناعية 🌍"
+  },
+  {
+   "username": "daw.juzayat",
+   "displayName": "ضوء وجزيئات",
+   "bio": "حساب تجريبي · من أول جزيء إلى أشعة الليزر 🔦"
+  },
+  {
+   "username": "majal.maghnati",
+   "displayName": "مجال مغناطيسي",
+   "bio": "حساب تجريبي · نرى ما لا يُرى 🧭"
+  },
+  {
+   "username": "qatarat",
+   "displayName": "قطرات",
+   "bio": "حساب تجريبي · السوائل بالتصوير البطيء 💧"
+  },
+  {
+   "username": "taht.adasa",
+   "displayName": "تحت العدسة",
+   "bio": "حساب تجريبي · أشياء صغيرة عن قرب 🔬"
   }
  ],
  "videos": [
+  {
+   "id": "nasa-nasa-minute-dec-4-2026",
+   "account": "mujaz.fadaa",
+   "video": "videos/nasa-nasa-minute-dec-4-2026.mp4",
+   "thumbnail": "thumbnails/nasa-nasa-minute-dec-4-2026.jpg",
+   "caption": "دقيقة ناسا، 4 ديسمبر 2026: إمدادات جديدة للمحطة، ومرور يوروبا كليبر قرب الأرض، وتجربة اتصالات كمّية 📰 (بالإنجليزية) #أخبار_الفضاء #ناسا\nالمصدر: NASA",
+   "title": "دقيقة ناسا، 4 ديسمبر 2026",
+   "text": "إمدادات جديدة للمحطة، ومرور يوروبا كليبر قرب الأرض، وتجربة اتصالات كمّية 📰 (بالإنجليزية)\n#أخبار_الفضاء #ناسا\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/NASA%20Minute%20Dec.%204%2C%202026",
+   "durationMs": 91600,
+   "createdAt": 1798113600000
+  },
+  {
+   "id": "nasa-roman-space-telescope-processing-at-phsf",
+   "account": "ayn.telescope",
+   "video": "videos/nasa-roman-space-telescope-processing-at-phsf.mp4",
+   "thumbnail": "thumbnails/nasa-roman-space-telescope-processing-at-phsf.jpg",
+   "caption": "أغسطس 2026: تلسكوب «نانسي غريس رومان» بعد تثبيته على القطعة التي تصله بالصاروخ. مجال رؤيته أوسع من هابل بأكثر من 100 مرة 🔭 #تلسكوب_رومان #أخبار_الفضاء\nالمصدر: NASA",
+   "title": "أغسطس 2026: تلسكوب «نانسي غريس رومان» بعد تثبيته على القطعة التي تصله بالصاروخ",
+   "text": "مجال رؤيته أوسع من هابل بأكثر من 100 مرة 🔭\n#تلسكوب_رومان #أخبار_الفضاء\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/KSC-20260818-MH-JMT01-0001-Roman_Space_Telescope_Processing_at_PHSF-M21913",
+   "durationMs": 67867,
+   "createdAt": 1798102800000
+  },
+  {
+   "id": "nasa-artemis-ii-parachutes-at-splashdown",
+   "account": "awdat.artemis",
+   "video": "videos/nasa-artemis-ii-parachutes-at-splashdown.mp4",
+   "thumbnail": "thumbnails/nasa-artemis-ii-parachutes-at-splashdown.jpg",
+   "caption": "المظلات الثلاث لمركبة أوريون لحظة الهبوط في المحيط الهادئ، 10 أبريل 2026 🪂 #أرتميس #أخبار_الفضاء\nالمصدر: NASA",
+   "title": "المظلات الثلاث لمركبة أوريون لحظة الهبوط في المحيط الهادئ",
+   "text": "10 أبريل 2026 🪂\n#أرتميس #أخبار_الفضاء\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/A2%20chutes%20to%20splashdown",
+   "durationMs": 26100,
+   "createdAt": 1798092000000
+  },
+  {
+   "id": "nasa-orion-camera-view-of-artemis-ii-liftoff",
+   "account": "madar.akhbar",
+   "video": "videos/nasa-orion-camera-view-of-artemis-ii-liftoff.mp4",
+   "thumbnail": "thumbnails/nasa-orion-camera-view-of-artemis-ii-liftoff.jpg",
+   "caption": "إقلاع أرتميس 2 كما صوّرته كاميرا على مركبة أوريون، 1 أبريل 2026. أربعة رواد في رحلة تقارب 10 أيام حول القمر 🚀 #أرتميس #أخبار_الفضاء\nالمصدر: NASA",
+   "title": "إقلاع أرتميس 2 كما صوّرته كاميرا على مركبة أوريون",
+   "text": "1 أبريل 2026. أربعة رواد في رحلة تقارب 10 أيام حول القمر 🚀\n#أرتميس #أخبار_الفضاء\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/art002m1200912222_Liftoff_1",
+   "durationMs": 53800,
+   "createdAt": 1798081200000
+  },
+  {
+   "id": "wm-swallowing-the-magnet",
+   "account": "hadiqat.kimya",
+   "video": "videos/wm-swallowing-the-magnet.mp4",
+   "thumbnail": "thumbnails/wm-swallowing-the-magnet.jpg",
+   "caption": "معجون مغناطيسي يبتلع مغناطيسًا كاملًا! استغرق الأمر نحو 40 دقيقة في الواقع 🧲 #مغناطيس #تجارب\nالمصدر: Dave Ginsberg (CC BY 2.0) – Wikimedia Commons",
+   "title": "معجون مغناطيسي يبتلع مغناطيسًا كاملًا!",
+   "text": "استغرق الأمر نحو 40 دقيقة في الواقع 🧲\n#مغناطيس #تجارب\nالمصدر: Dave Ginsberg (CC BY 2.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swallowing_the_Magnet.webm",
+   "durationMs": 12083,
+   "createdAt": 1798070400000
+  },
+  {
+   "id": "wm-briggs-rauscher-reaction",
+   "account": "kimya.alwan",
+   "video": "videos/wm-briggs-rauscher-reaction.mp4",
+   "thumbnail": "thumbnails/wm-briggs-rauscher-reaction.jpg",
+   "caption": "تفاعل بريغز–راوشر: محلول يغيّر لونه ذهابًا وإيابًا من تلقاء نفسه. من التفاعلات المتذبذبة القليلة المعروفة 🧪 #كيمياء #تجارب\nالمصدر: Maxim Bilovitskiy (CC BY-SA 4.0) – Wikimedia Commons",
+   "title": "تفاعل بريغز–راوشر",
+   "text": "محلول يغيّر لونه ذهابًا وإيابًا من تلقاء نفسه. من التفاعلات المتذبذبة القليلة المعروفة 🧪\n#كيمياء #تجارب\nالمصدر: Maxim Bilovitskiy (CC BY-SA 4.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Briggs%E2%80%93Rauscher_reaction.webm",
+   "durationMs": 31732,
+   "createdAt": 1798059600000
+  },
+  {
+   "id": "nasa-artemis-ii-trans-lunar-injection",
+   "account": "yawm.artemis",
+   "video": "videos/nasa-artemis-ii-trans-lunar-injection.mp4",
+   "thumbnail": "thumbnails/nasa-artemis-ii-trans-lunar-injection.jpg",
+   "caption": "رائدة الفضاء كريستينا كوك تشرح المناورة التي ترسل أوريون نحو القمر، أبريل 2026 🌙 (بالإنجليزية) #أرتميس #أخبار_الفضاء\nالمصدر: NASA",
+   "title": "رائدة الفضاء كريستينا كوك تشرح المناورة التي ترسل أوريون نحو القمر",
+   "text": "أبريل 2026 🌙 (بالإنجليزية)\n#أرتميس #أخبار_الفضاء\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL",
+   "durationMs": 72500,
+   "createdAt": 1798048800000
+  },
+  {
+   "id": "nasa-what-is-a-black-hole-we-asked-a-nasa-expert",
+   "account": "asilat.kawn",
+   "video": "videos/nasa-what-is-a-black-hole-we-asked-a-nasa-expert.mp4",
+   "thumbnail": "thumbnails/nasa-what-is-a-black-hole-we-asked-a-nasa-expert.jpg",
+   "caption": "ما هو الثقب الأسود؟ ليس ثقبًا، بل منطقة شديدة الكثافة لا يفلت منها حتى الضوء 🕳️ (بالإنجليزية) #ثقب_أسود #علوم\nالمصدر: NASA",
+   "title": "ما هو الثقب الأسود؟",
+   "text": "ليس ثقبًا، بل منطقة شديدة الكثافة لا يفلت منها حتى الضوء 🕳️ (بالإنجليزية)\n#ثقب_أسود #علوم\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/What%20is%20a%20Black%20Hole",
+   "durationMs": 93205,
+   "createdAt": 1798038000000
+  },
+  {
+   "id": "nasa-artemis-ii-science-avatar-vertical-video",
+   "account": "mujaz.fadaa",
+   "video": "videos/nasa-artemis-ii-science-avatar-vertical-video.mp4",
+   "thumbnail": "thumbnails/nasa-artemis-ii-science-avatar-vertical-video.jpg",
+   "caption": "شرائح تحمل خلايا من رواد أرتميس 2 ترافقهم حول القمر لدراسة أثر الإشعاع على الصحة 🧬 (بالإنجليزية) #أرتميس #أخبار_العلوم\nالمصدر: NASA",
+   "title": "شرائح تحمل خلايا من رواد أرتميس 2 ترافقهم حول القمر لدراسة أثر الإشعاع على الصحة 🧬 (بالإنجليزية)",
+   "text": "#أرتميس #أخبار_العلوم\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/Artemis%20II%20Science%20-%20AVATAR%20Vertical%20Video",
+   "durationMs": 75767,
+   "createdAt": 1798027200000
+  },
   {
    "id": "nasa-roman-space-telescope-plaque-install",
    "account": "nashrat.fada",
    "video": "videos/nasa-roman-space-telescope-plaque-install.mp4",
    "thumbnail": "thumbnails/nasa-roman-space-telescope-plaque-install.jpg",
    "caption": "27 يوليو 2026: تركيب لوحة تذكارية على تلسكوب رومان، وفيها بطاقة ذاكرة تحمل أكثر من 1.35 مليون اسم من أنحاء العالم 💾 #تلسكوب_رومان #أخبار_الفضاء\nالمصدر: NASA",
+   "title": "27 يوليو 2026: تركيب لوحة تذكارية على تلسكوب رومان",
+   "text": "وفيها بطاقة ذاكرة تحمل أكثر من 1.35 مليون اسم من أنحاء العالم 💾\n#تلسكوب_رومان #أخبار_الفضاء\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/KSC-20260727-MH-JMT01-0001-Roman_Space_Telescope_Plaque_Install_PHSF-M21913",
    "durationMs": 33133,
-   "createdAt": 1797991200000
+   "createdAt": 1798016400000
+  },
+  {
+   "id": "wm-gw170817-last-dance-of-neutron-star-pair",
+   "account": "tasadum.nujum",
+   "video": "videos/wm-gw170817-last-dance-of-neutron-star-pair.mp4",
+   "thumbnail": "thumbnails/wm-gw170817-last-dance-of-neutron-star-pair.jpg",
+   "caption": "الرقصة الأخيرة لنجمين نيوترونيين قبل اندماجهما (محاكاة). في الواقع يحدث ذلك في أقل من جزء من مئة من الثانية 💥 #نجوم #علوم\nالمصدر: Bruno Giacomazzo (CC BY 3.0) – Wikimedia Commons",
+   "title": "الرقصة الأخيرة لنجمين نيوترونيين قبل اندماجهما (محاكاة)",
+   "text": "في الواقع يحدث ذلك في أقل من جزء من مئة من الثانية 💥\n#نجوم #علوم\nالمصدر: Bruno Giacomazzo (CC BY 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:GW170817-_Last_Dance_of_Neutron_Star_Pair.webm",
+   "durationMs": 61386,
+   "createdAt": 1798005600000
+  },
+  {
+   "id": "wm-a-freezing-soap-bubble-in-mcgregor-minnesota",
+   "account": "mukhtabar.saghir",
+   "video": "videos/wm-a-freezing-soap-bubble-in-mcgregor-minnesota.mp4",
+   "thumbnail": "thumbnails/wm-a-freezing-soap-bubble-in-mcgregor-minnesota.jpg",
+   "caption": "فقاعة صابون تتجمد أمامك. حركة البلورات سببها اختلاف التوتر السطحي في السائل، وهو تأثير مارانغوني ❄️ #فيزياء #تجارب\nالمصدر: Lorie Shaull (CC BY 2.0) – Wikimedia Commons",
+   "title": "فقاعة صابون تتجمد أمامك",
+   "text": "حركة البلورات سببها اختلاف التوتر السطحي في السائل، وهو تأثير مارانغوني ❄️\n#فيزياء #تجارب\nالمصدر: Lorie Shaull (CC BY 2.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_freezing_soap_bubble_in_McGregor,_Minnesota.webm",
+   "durationMs": 24300,
+   "createdAt": 1797994800000
+  },
+  {
+   "id": "nasa-artemis-ii-upper-stage-separation",
+   "account": "yawm.artemis",
+   "video": "videos/nasa-artemis-ii-upper-stage-separation.mp4",
+   "thumbnail": "thumbnails/nasa-artemis-ii-upper-stage-separation.jpg",
+   "caption": "انفصال المرحلة العليا للصاروخ عن أوريون، 1 أبريل 2026. استُخدمت بعدها هدفًا للتدريب على المناورة 🛰️ #أرتميس #أخبار_الفضاء\nالمصدر: NASA",
+   "title": "انفصال المرحلة العليا للصاروخ عن أوريون",
+   "text": "1 أبريل 2026. استُخدمت بعدها هدفًا للتدريب على المناورة 🛰️\n#أرتميس #أخبار_الفضاء\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/cmasaw1_20260402015754_3",
+   "durationMs": 20967,
+   "createdAt": 1797984000000
+  },
+  {
+   "id": "nasa-astronaut-requirements-myth-or-fact",
+   "account": "jism.fadaa",
+   "video": "videos/nasa-astronaut-requirements-myth-or-fact.mp4",
+   "thumbnail": "thumbnails/nasa-astronaut-requirements-myth-or-fact.jpg",
+   "caption": "شروط أن تصبح رائد فضاء: حقيقة أم خرافة؟ المؤهلات والخبرة التي تبحث عنها ناسا فعلًا 👩‍🚀 (بالإنجليزية) #رواد_الفضاء #علوم\nالمصدر: NASA",
+   "title": "شروط أن تصبح رائد فضاء",
+   "text": "حقيقة أم خرافة؟ المؤهلات والخبرة التي تبحث عنها ناسا فعلًا 👩‍🚀 (بالإنجليزية)\n#رواد_الفضاء #علوم\nالمصدر: NASA",
+   "category": "health",
+   "sourceUrl": "https://images.nasa.gov/details/Astronaut%20Requirements%20Myth%20or%20Fact",
+   "durationMs": 63567,
+   "createdAt": 1797973200000
+  },
+  {
+   "id": "nasa-piloting-orion-during-artemis-ii",
+   "account": "qumrat.orion",
+   "video": "videos/nasa-piloting-orion-during-artemis-ii.mp4",
+   "thumbnail": "thumbnails/nasa-piloting-orion-during-artemis-ii.jpg",
+   "caption": "فيكتور غلوفر يتحدث عن قيادة أوريون يدويًا، وهي أول مرة يقودها إنسان في الفضاء 🧑‍✈️ (بالإنجليزية) #أرتميس #رواد_الفضاء\nالمصدر: NASA",
+   "title": "فيكتور غلوفر يتحدث عن قيادة أوريون يدويًا",
+   "text": "وهي أول مرة يقودها إنسان في الفضاء 🧑‍✈️ (بالإنجليزية)\n#أرتميس #رواد_الفضاء\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/jsc2026m000055_Piloting_Orion_during_Artemis_II_AVAIL",
+   "durationMs": 58500,
+   "createdAt": 1797962400000
+  },
+  {
+   "id": "nasa-underwater-robots-for-space-exploration-videograph",
+   "account": "robotat.bahr",
+   "video": "videos/nasa-underwater-robots-for-space-exploration-videograph.mp4",
+   "thumbnail": "thumbnails/nasa-underwater-robots-for-space-exploration-videograph.jpg",
+   "caption": "روبوتات سبّاحة صغيرة قد تستكشف يومًا المحيطات تحت جليد أقمار مثل أوروبا. هنا نماذج أولية تُختبر في مسبح 🤖 #روبوتات #علوم\nالمصدر: NASA/JPL-Caltech",
+   "title": "روبوتات سبّاحة صغيرة قد تستكشف يومًا المحيطات تحت جليد أقمار مثل أوروبا",
+   "text": "هنا نماذج أولية تُختبر في مسبح 🤖\n#روبوتات #علوم\nالمصدر: NASA/JPL-Caltech",
+   "category": "technology",
+   "sourceUrl": "https://images.nasa.gov/details/Underwater%20Robots%20for%20Space%20Exploration%20-%20videographer%20of%20the%20year",
+   "durationMs": 75648,
+   "createdAt": 1797951600000
+  },
+  {
+   "id": "nasa-is-polar-ice-melting-we-asked-a-nasa-expert",
+   "account": "jaleed.qutb",
+   "video": "videos/nasa-is-polar-ice-melting-we-asked-a-nasa-expert.mp4",
+   "thumbnail": "thumbnails/nasa-is-polar-ice-melting-we-asked-a-nasa-expert.jpg",
+   "caption": "هل يذوب جليد القطبين؟ نعم، وهو المساهم الأول في ارتفاع مستوى البحر 🧊 (أغسطس 2026، بالإنجليزية) #مناخ #علوم\nالمصدر: NASA",
+   "title": "هل يذوب جليد القطبين؟",
+   "text": "نعم، وهو المساهم الأول في ارتفاع مستوى البحر 🧊 (أغسطس 2026، بالإنجليزية)\n#مناخ #علوم\nالمصدر: NASA",
+   "category": "environment",
+   "sourceUrl": "https://images.nasa.gov/details/Is%20Polar%20Ice%20Melting",
+   "durationMs": 76567,
+   "createdAt": 1797940800000
+  },
+  {
+   "id": "wm-gallium-beating-heart",
+   "account": "maadan.ghalium",
+   "video": "videos/wm-gallium-beating-heart.mp4",
+   "thumbnail": "thumbnails/wm-gallium-beating-heart.jpg",
+   "caption": "قلب الغاليوم النابض: قطرة معدن سائل تنبض كأنها قلب 💓 #غاليوم #كيمياء\nالمصدر: Maxim Bilovitskiy (CC BY-SA 4.0) – Wikimedia Commons",
+   "title": "قلب الغاليوم النابض",
+   "text": "قطرة معدن سائل تنبض كأنها قلب 💓\n#غاليوم #كيمياء\nالمصدر: Maxim Bilovitskiy (CC BY-SA 4.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallium_beating_heart.webm",
+   "durationMs": 33120,
+   "createdAt": 1797930000000
+  },
+  {
+   "id": "wm-slow-motion-splash-2022-nov-24",
+   "account": "qatarat",
+   "video": "videos/wm-slow-motion-splash-2022-nov-24.mp4",
+   "thumbnail": "thumbnails/wm-slow-motion-splash-2022-nov-24.jpg",
+   "caption": "ماذا يحدث لحظة ارتطام الماء؟ رذاذ بالتصوير البطيء 💧 #فيزياء #تصوير_بطيء\nالمصدر: Nesnad (CC BY-SA 4.0) – Wikimedia Commons",
+   "title": "ماذا يحدث لحظة ارتطام الماء؟",
+   "text": "رذاذ بالتصوير البطيء 💧\n#فيزياء #تصوير_بطيء\nالمصدر: Nesnad (CC BY-SA 4.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slow_Motion_splash_-_2022_Nov_24.webm",
+   "durationMs": 14167,
+   "createdAt": 1797919200000
   },
   {
    "id": "nasa-roman-space-telescope-arrives-at-ksc",
@@ -83,8 +506,129 @@
    "video": "videos/nasa-roman-space-telescope-arrives-at-ksc.mp4",
    "thumbnail": "thumbnails/nasa-roman-space-telescope-arrives-at-ksc.jpg",
    "caption": "21 يونيو 2026: تلسكوب رومان يصل إلى مركز كينيدي في فلوريدا على متن البارجة بيغاسوس 🚢 #تلسكوب_رومان #أخبار_الفضاء\nالمصدر: NASA",
+   "title": "21 يونيو 2026: تلسكوب رومان يصل إلى مركز كينيدي في فلوريدا على متن البارجة بيغاسوس 🚢",
+   "text": "#تلسكوب_رومان #أخبار_الفضاء\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/KSC-20260621-MH-SER01-0001-Roman_Space_Telescope_Arrival_Timelapse_GSFC-M21344",
    "durationMs": 24500,
-   "createdAt": 1797919200000
+   "createdAt": 1797908400000
+  },
+  {
+   "id": "nasa-artemis-ii-crew-module-and-service-module-separati",
+   "account": "awdat.artemis",
+   "video": "videos/nasa-artemis-ii-crew-module-and-service-module-separati.mp4",
+   "thumbnail": "thumbnails/nasa-artemis-ii-crew-module-and-service-module-separati.jpg",
+   "caption": "انفصال وحدة الطاقم عن وحدة الخدمة قبل دخول الغلاف الجوي، 10 أبريل 2026 🌏 #أرتميس #أخبار_الفضاء\nالمصدر: NASA",
+   "title": "انفصال وحدة الطاقم عن وحدة الخدمة قبل دخول الغلاف الجوي",
+   "text": "10 أبريل 2026 🌏\n#أرتميس #أخبار_الفضاء\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/_art002m1201002333B_SHARED_ART-SAW3_2026_100_2333B",
+   "durationMs": 8167,
+   "createdAt": 1797897600000
+  },
+  {
+   "id": "nasa-how-are-we-made-of-star-stuff-we-asked-a-nasa-expe",
+   "account": "asilat.kawn",
+   "video": "videos/nasa-how-are-we-made-of-star-stuff-we-asked-a-nasa-expe.mp4",
+   "thumbnail": "thumbnails/nasa-how-are-we-made-of-star-stuff-we-asked-a-nasa-expe.jpg",
+   "caption": "هل نحن فعلًا من غبار النجوم؟ معظم عناصر جسمك تكوّنت داخل نجوم قديمة قبل وجود الأرض ✨ (بالإنجليزية) #نجوم #علوم\nالمصدر: NASA",
+   "title": "هل نحن فعلًا من غبار النجوم؟",
+   "text": "معظم عناصر جسمك تكوّنت داخل نجوم قديمة قبل وجود الأرض ✨ (بالإنجليزية)\n#نجوم #علوم\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/How%20Are%20We%20Made%20of%20Star%20Stuff%20Horizontal",
+   "durationMs": 93867,
+   "createdAt": 1797886800000
+  },
+  {
+   "id": "nasa-artemis-ii-lunar-flyby-visualization-for-april-1-l",
+   "account": "masar.qamar",
+   "video": "videos/nasa-artemis-ii-lunar-flyby-visualization-for-april-1-l.mp4",
+   "thumbnail": "thumbnails/nasa-artemis-ii-lunar-flyby-visualization-for-april-1-l.jpg",
+   "caption": "محاكاة لما يراه رواد أرتميس 2 من النافذة أثناء مرورهم حول القمر 🌗 (بدون صوت) #أرتميس #القمر\nالمصدر: NASA",
+   "title": "محاكاة لما يراه رواد أرتميس 2 من النافذة أثناء مرورهم حول القمر 🌗 (بدون صوت)",
+   "text": "#أرتميس #القمر\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/lunarflyby_1min_2160p30",
+   "durationMs": 57433,
+   "createdAt": 1797876000000
+  },
+  {
+   "id": "wm-atomic-force-microscope",
+   "account": "dharra",
+   "video": "videos/wm-atomic-force-microscope.mp4",
+   "thumbnail": "thumbnails/wm-atomic-force-microscope.jpg",
+   "caption": "كيف «يلمس» المجهر السطح ليرسمه؟ مبدأ عمل مجهر القوة الذرية ⚛️ #فيزياء #نانو\nالمصدر: Jubobroff (CC BY-SA 4.0) – Wikimedia Commons",
+   "title": "كيف «يلمس» المجهر السطح ليرسمه؟",
+   "text": "مبدأ عمل مجهر القوة الذرية ⚛️\n#فيزياء #نانو\nالمصدر: Jubobroff (CC BY-SA 4.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atomic_Force_Microscope.ogv",
+   "durationMs": 92931,
+   "createdAt": 1797865200000
+  },
+  {
+   "id": "wm-magnet-nail-chain",
+   "account": "maghnatis",
+   "video": "videos/wm-magnet-nail-chain.mp4",
+   "thumbnail": "thumbnails/wm-magnet-nail-chain.jpg",
+   "caption": "سلسلة مسامير يحملها مغناطيس واحد 🧲 #مغناطيس #فيزياء\nالمصدر: Alejandro Garcia (CC BY 3.0) – Wikimedia Commons",
+   "title": "سلسلة مسامير يحملها مغناطيس واحد 🧲",
+   "text": "#مغناطيس #فيزياء\nالمصدر: Alejandro Garcia (CC BY 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnet_Nail_Chain.webm",
+   "durationMs": 24954,
+   "createdAt": 1797854400000
+  },
+  {
+   "id": "nasa-nasa-minute-march-13-2026",
+   "account": "nashrat.fada",
+   "video": "videos/nasa-nasa-minute-march-13-2026.mp4",
+   "thumbnail": "thumbnails/nasa-nasa-minute-march-13-2026.jpg",
+   "caption": "دقيقة ناسا: أبرز أخبار الأسبوع، نشرة 13 مارس 2026 📰 (بالإنجليزية) #أخبار_الفضاء #ناسا\nالمصدر: NASA",
+   "title": "دقيقة ناسا: أبرز أخبار الأسبوع",
+   "text": "نشرة 13 مارس 2026 📰 (بالإنجليزية)\n#أخبار_الفضاء #ناسا\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/NASA%20Minute%20March%2013%2C%202026",
+   "durationMs": 87400,
+   "createdAt": 1797843600000
+  },
+  {
+   "id": "nasa-artemis-ii-crew-install-sd-card-into-zero-g-indica",
+   "account": "qumrat.orion",
+   "video": "videos/nasa-artemis-ii-crew-install-sd-card-into-zero-g-indica.mp4",
+   "thumbnail": "thumbnails/nasa-artemis-ii-crew-install-sd-card-into-zero-g-indica.jpg",
+   "caption": "رواد أرتميس 2 يضعون بطاقة ذاكرة داخل الدمية التي تطفو عند انعدام الوزن 🧸 (مارس 2026) #أرتميس #رواد_الفضاء\nالمصدر: NASA",
+   "title": "رواد أرتميس 2 يضعون بطاقة ذاكرة داخل الدمية التي تطفو عند انعدام الوزن 🧸 (مارس 2026)",
+   "text": "#أرتميس #رواد_الفضاء\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/KSC-20260329_MH-GEB01-0001_Artemis_II_Crew_Zero_G_SD_Card_Install_M18703",
+   "durationMs": 31133,
+   "createdAt": 1797832800000
+  },
+  {
+   "id": "nasa-x-59-team-reflects-on-completing-first-flight",
+   "account": "ajniha.tayaran",
+   "video": "videos/nasa-x-59-team-reflects-on-completing-first-flight.mp4",
+   "thumbnail": "thumbnails/nasa-x-59-team-reflects-on-completing-first-flight.jpg",
+   "caption": "الطائرة X-59 الأسرع من الصوت والهادئة حلّقت لأول مرة في 28 أكتوبر 2025. فريقها يتحدث عن تلك اللحظة ✈️ (بالإنجليزية) #طيران #أخبار_العلوم\nالمصدر: NASA",
+   "title": "الطائرة X-59 الأسرع من الصوت والهادئة حلّقت لأول مرة في 28 أكتوبر 2025",
+   "text": "فريقها يتحدث عن تلك اللحظة ✈️ (بالإنجليزية)\n#طيران #أخبار_العلوم\nالمصدر: NASA",
+   "category": "technology",
+   "sourceUrl": "https://images.nasa.gov/details/NHQ20251231ARMD01",
+   "durationMs": 79167,
+   "createdAt": 1797822000000
+  },
+  {
+   "id": "nasa-how-do-astronauts-unwind-in-space",
+   "account": "hayat.mahatta",
+   "video": "videos/nasa-how-do-astronauts-unwind-in-space.mp4",
+   "thumbnail": "thumbnails/nasa-how-do-astronauts-unwind-in-space.jpg",
+   "caption": "كيف يرتاح رواد الفضاء بعد يوم عمل طويل؟ 🎶 (ديسمبر 2025، بالإنجليزية) #محطة_الفضاء #رواد_الفضاء\nالمصدر: NASA",
+   "title": "كيف يرتاح رواد الفضاء بعد يوم عمل طويل؟",
+   "text": "🎶 (ديسمبر 2025، بالإنجليزية)\n#محطة_الفضاء #رواد_الفضاء\nالمصدر: NASA",
+   "category": "health",
+   "sourceUrl": "https://images.nasa.gov/details/jsc2025m000039-How_Do_Astronauts_Unwind_in_Space",
+   "durationMs": 89367,
+   "createdAt": 1797811200000
   },
   {
    "id": "wm-chemical-traffic-light",
@@ -92,8 +636,207 @@
    "video": "videos/wm-chemical-traffic-light.mp4",
    "thumbnail": "thumbnails/wm-chemical-traffic-light.jpg",
    "caption": "إشارة المرور الكيميائية: محلول واحد يمر بأكثر من لون 🚦 #كيمياء #تجارب\nالمصدر: Brian Bennett (CC BY 3.0) – Wikimedia Commons",
+   "title": "إشارة المرور الكيميائية",
+   "text": "محلول واحد يمر بأكثر من لون 🚦\n#كيمياء #تجارب\nالمصدر: Brian Bennett (CC BY 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chemical_Traffic_Light.webm",
    "durationMs": 56030,
-   "createdAt": 1797847200000
+   "createdAt": 1797800400000
+  },
+  {
+   "id": "wm-flying-past-pluto",
+   "account": "kawakib.baeeda",
+   "video": "videos/wm-flying-past-pluto.mp4",
+   "thumbnail": "thumbnails/wm-flying-past-pluto.jpg",
+   "caption": "مرور قرب بلوتو: رسوم مصنوعة من صور حقيقية التقطتها نيو هورايزونز في يوليو 2015 🪐 (بدون صوت) #بلوتو #علوم\nالمصدر: APOD Videos (CC BY 3.0) – Wikimedia Commons",
+   "title": "مرور قرب بلوتو",
+   "text": "رسوم مصنوعة من صور حقيقية التقطتها نيو هورايزونز في يوليو 2015 🪐 (بدون صوت)\n#بلوتو #علوم\nالمصدر: APOD Videos (CC BY 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_Past_Pluto.webm",
+   "durationMs": 23000,
+   "createdAt": 1797789600000
+  },
+  {
+   "id": "nasa-how-does-nasa-test-health-responses-to-pressure-ch",
+   "account": "jism.fadaa",
+   "video": "videos/nasa-how-does-nasa-test-health-responses-to-pressure-ch.mp4",
+   "thumbnail": "thumbnails/nasa-how-does-nasa-test-health-responses-to-pressure-ch.jpg",
+   "caption": "متطوعون يعيشون داخل غرفة مضغوطة لفترات طويلة لفهم أثر تغيّر الضغط على جسم رائد الفضاء 🫁 (مارس 2026) #صحة #أخبار_العلوم\nالمصدر: NASA",
+   "title": "متطوعون يعيشون داخل غرفة مضغوطة لفترات طويلة لفهم أثر تغيّر الضغط على جسم رائد الفضاء 🫁 (مارس 2026)",
+   "text": "#صحة #أخبار_العلوم\nالمصدر: NASA",
+   "category": "health",
+   "sourceUrl": "https://images.nasa.gov/details/jsc2026m000053_How_Does_NASA_Test_Health_Responses_to_Pressure_Changes_Astronauts_Experience_in_Space-260325",
+   "durationMs": 76633,
+   "createdAt": 1797778800000
+  },
+  {
+   "id": "nasa-meet-europa-clipper-s-solar-array-wings",
+   "account": "qamar.europa",
+   "video": "videos/nasa-meet-europa-clipper-s-solar-array-wings.mp4",
+   "thumbnail": "thumbnails/nasa-meet-europa-clipper-s-solar-array-wings.jpg",
+   "caption": "أجنحة شمسية يتجاوز امتدادها مع المركبة 30 مترًا، لأن ضوء الشمس عند المشتري ضعيف جدًا ☀️ (2024) #يوروبا_كليبر #علوم\nالمصدر: NASA/JPL-Caltech",
+   "title": "أجنحة شمسية يتجاوز امتدادها مع المركبة 30 مترًا",
+   "text": "لأن ضوء الشمس عند المشتري ضعيف جدًا ☀️ (2024)\n#يوروبا_كليبر #علوم\nالمصدر: NASA/JPL-Caltech",
+   "category": "technology",
+   "sourceUrl": "https://images.nasa.gov/details/JPL-20240827-CLIPPRf-0001-Meet%20Europa%20Clipper%20Solar%20Array%20Wings",
+   "durationMs": 87467,
+   "createdAt": 1797768000000
+  },
+  {
+   "id": "nasa-lucy-ep-3-trojan-asteroids",
+   "account": "kuwaykibat",
+   "video": "videos/nasa-lucy-ep-3-trojan-asteroids.mp4",
+   "thumbnail": "thumbnails/nasa-lucy-ep-3-trojan-asteroids.jpg",
+   "caption": "المركبة لوسي في أول رحلة إلى كويكبات طروادة التي ترافق المشتري في مداره ☄️ (بالإنجليزية) #كويكبات #علوم\nالمصدر: NASA",
+   "title": "المركبة لوسي في أول رحلة إلى كويكبات طروادة التي ترافق المشتري في مداره ☄️ (بالإنجليزية)",
+   "text": "#كويكبات #علوم\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/Lucy_EP3_Trojan_Asteroids",
+   "durationMs": 91178,
+   "createdAt": 1797757200000
+  },
+  {
+   "id": "nasa-first-video-of-nasa-s-ingenuity-mars-helicopter-in",
+   "account": "sath.mirrikh",
+   "video": "videos/nasa-first-video-of-nasa-s-ingenuity-mars-helicopter-in.mp4",
+   "thumbnail": "thumbnails/nasa-first-video-of-nasa-s-ingenuity-mars-helicopter-in.jpg",
+   "caption": "أول طيران آلي مضبوط على كوكب آخر: المروحية إنجينويتي، 19 أبريل 2021 🚁 #المريخ #أرشيف\nالمصدر: NASA/JPL-Caltech",
+   "title": "أول طيران آلي مضبوط على كوكب آخر",
+   "text": "المروحية إنجينويتي، 19 أبريل 2021 🚁\n#المريخ #أرشيف\nالمصدر: NASA/JPL-Caltech",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/JPL-20210419-TECHf-0001-First%20Video%20of%20NASA%E2%80%99s%20Ingenuity%20Mars%20Helicopter%20in%20Flight",
+   "durationMs": 57002,
+   "createdAt": 1797746400000
+  },
+  {
+   "id": "wm-glowing-pickle-alejandro-garcia",
+   "account": "tafaul",
+   "video": "videos/wm-glowing-pickle-alejandro-garcia.mp4",
+   "thumbnail": "thumbnails/wm-glowing-pickle-alejandro-garcia.jpg",
+   "caption": "مخلل يتوهّج عند مرور الكهرباء فيه! ⚠️ للمشاهدة فقط: كهرباء المنزل قاتلة، لا تجرّبها #فيزياء #تجارب\nالمصدر: Alejandro Garcia (CC BY 4.0) – Wikimedia Commons",
+   "title": "مخلل يتوهّج عند مرور الكهرباء فيه!",
+   "text": "⚠️ للمشاهدة فقط: كهرباء المنزل قاتلة، لا تجرّبها\n#فيزياء #تجارب\nالمصدر: Alejandro Garcia (CC BY 4.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glowing_Pickle_Alejandro_Garcia.webm",
+   "durationMs": 32667,
+   "createdAt": 1797735600000
+  },
+  {
+   "id": "wm-neodymium-magnet-repels-a-toothpick",
+   "account": "taht.adasa",
+   "video": "videos/wm-neodymium-magnet-repels-a-toothpick.mp4",
+   "thumbnail": "thumbnails/wm-neodymium-magnet-repels-a-toothpick.jpg",
+   "caption": "عود أسنان خشبي يتنافر مع قطبي مغناطيس قوي! 🪵 #مغناطيس #فيزياء\nالمصدر: auqawater (CC BY 3.0) – Wikimedia Commons",
+   "title": "عود أسنان خشبي يتنافر مع قطبي مغناطيس قوي!",
+   "text": "🪵\n#مغناطيس #فيزياء\nالمصدر: auqawater (CC BY 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neodymium_magnet_repels_a_Toothpick.webm",
+   "durationMs": 58058,
+   "createdAt": 1797724800000
+  },
+  {
+   "id": "nasa-nasa-astronaut-jonny-kim-advances-research-aboard",
+   "account": "yawmiyat.raed",
+   "video": "videos/nasa-nasa-astronaut-jonny-kim-advances-research-aboard.mp4",
+   "thumbnail": "thumbnails/nasa-nasa-astronaut-jonny-kim-advances-research-aboard.jpg",
+   "caption": "ديسمبر 2025: رائد الفضاء جوني كيم يختم مهمته الأولى على المحطة الدولية. هذه بعض التجارب التي أجراها 🔬 #محطة_الفضاء #أخبار_الفضاء\nالمصدر: NASA",
+   "title": "ديسمبر 2025: رائد الفضاء جوني كيم يختم مهمته الأولى على المحطة الدولية",
+   "text": "هذه بعض التجارب التي أجراها 🔬\n#محطة_الفضاء #أخبار_الفضاء\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/jsc2025m000038-NASA_Astronaut_Jonny_Kim_Advances_Research_Aboard_Space_Station_social",
+   "durationMs": 67700,
+   "createdAt": 1797714000000
+  },
+  {
+   "id": "nasa-how-do-astronauts-exercise-in-space",
+   "account": "hayat.mahatta",
+   "video": "videos/nasa-how-do-astronauts-exercise-in-space.mp4",
+   "thumbnail": "thumbnails/nasa-how-do-astronauts-exercise-in-space.jpg",
+   "caption": "ساعتان من الرياضة يوميًا: هكذا يحافظ رواد المحطة على صحتهم 🏋️ (يناير 2025، بالإنجليزية) #محطة_الفضاء #صحة\nالمصدر: NASA",
+   "title": "ساعتان من الرياضة يوميًا",
+   "text": "هكذا يحافظ رواد المحطة على صحتهم 🏋️ (يناير 2025، بالإنجليزية)\n#محطة_الفضاء #صحة\nالمصدر: NASA",
+   "category": "health",
+   "sourceUrl": "https://images.nasa.gov/details/jsc2025m000002_How_Do_Astronauts_Exercise_in_Space_250106-MP4",
+   "durationMs": 89200,
+   "createdAt": 1797703200000
+  },
+  {
+   "id": "nasa-mars-after-dark-what-nasa-rovers-really-see",
+   "account": "layl.mirrikh",
+   "video": "videos/nasa-mars-after-dark-what-nasa-rovers-really-see.mp4",
+   "thumbnail": "thumbnails/nasa-mars-after-dark-what-nasa-rovers-really-see.jpg",
+   "caption": "هل تظهر النجوم في سماء المريخ ليلًا؟ يعتمد على الكاميرا: مركبات ناسا الجوالة لم تُصمَّم لتصوير المجرات 🔴 #المريخ #علوم\nالمصدر: NASA/JPL-Caltech",
+   "title": "هل تظهر النجوم في سماء المريخ ليلًا؟",
+   "text": "يعتمد على الكاميرا: مركبات ناسا الجوالة لم تُصمَّم لتصوير المجرات 🔴\n#المريخ #علوم\nالمصدر: NASA/JPL-Caltech",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/JPL-20250415-MARSf-0001-What_You_See_at_Night_on_Mars_2160cc",
+   "durationMs": 65536,
+   "createdAt": 1797692400000
+  },
+  {
+   "id": "nasa-artemis-ii-stacking-booster-segment-transport-from",
+   "account": "masar.qamar",
+   "video": "videos/nasa-artemis-ii-stacking-booster-segment-transport-from.mp4",
+   "thumbnail": "thumbnails/nasa-artemis-ii-stacking-booster-segment-transport-from.jpg",
+   "caption": "نقل جزء من معزّز صاروخ أرتميس 2 إلى مبنى التجميع بالتصوير المتسارع، نوفمبر 2024 🚚 #أرتميس #صواريخ\nالمصدر: NASA",
+   "title": "نقل جزء من معزّز صاروخ أرتميس 2 إلى مبنى التجميع بالتصوير المتسارع",
+   "text": "نوفمبر 2024 🚚\n#أرتميس #صواريخ\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/KSC-20241121-MH-FMX01-0001-Artemis-II-Stacking_2nd_Booster_Rollover_to_VAB-M10348_",
+   "durationMs": 72873,
+   "createdAt": 1797681600000
+  },
+  {
+   "id": "wm-chemical-garden-growing",
+   "account": "hadiqat.kimya",
+   "video": "videos/wm-chemical-garden-growing.mp4",
+   "thumbnail": "thumbnails/wm-chemical-garden-growing.jpg",
+   "caption": "حديقة كيميائية تنمو أمامك: أشكال تشبه النباتات من دون أي نبات 🌱 #كيمياء #تجارب\nالمصدر: CBMS188 (CC BY 3.0) – Wikimedia Commons",
+   "title": "حديقة كيميائية تنمو أمامك",
+   "text": "أشكال تشبه النباتات من دون أي نبات 🌱\n#كيمياء #تجارب\nالمصدر: CBMS188 (CC BY 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chemical_garden_growing.webm",
+   "durationMs": 59440,
+   "createdAt": 1797670800000
+  },
+  {
+   "id": "wm-cartwheel-galaxy-simulation",
+   "account": "tasadum.nujum",
+   "video": "videos/wm-cartwheel-galaxy-simulation.mp4",
+   "thumbnail": "thumbnails/wm-cartwheel-galaxy-simulation.jpg",
+   "caption": "كيف تكوّنت مجرة العجلة؟ محاكاة حاسوبية 🌌 (بدون صوت) #مجرات #علوم\nالمصدر: Valentin Perret (CC BY 3.0) – Wikimedia Commons",
+   "title": "كيف تكوّنت مجرة العجلة؟",
+   "text": "محاكاة حاسوبية 🌌 (بدون صوت)\n#مجرات #علوم\nالمصدر: Valentin Perret (CC BY 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cartwheel_galaxy_simulation.webm",
+   "durationMs": 29040,
+   "createdAt": 1797660000000
+  },
+  {
+   "id": "nasa-has-covid-affected-climate-change",
+   "account": "munakh.bebasata",
+   "video": "videos/nasa-has-covid-affected-climate-change.mp4",
+   "thumbnail": "thumbnails/nasa-has-covid-affected-climate-change.jpg",
+   "caption": "هل أثّر كوفيد في تغيّر المناخ؟ انخفضت الانبعاثات قليلًا في السنة الأولى، لكن ليس بما يكفي لأثر دائم 🌍 (بالإنجليزية) #مناخ #علوم\nالمصدر: NASA",
+   "title": "هل أثّر كوفيد في تغيّر المناخ؟",
+   "text": "انخفضت الانبعاثات قليلًا في السنة الأولى، لكن ليس بما يكفي لأثر دائم 🌍 (بالإنجليزية)\n#مناخ #علوم\nالمصدر: NASA",
+   "category": "environment",
+   "sourceUrl": "https://images.nasa.gov/details/Has%20COVID%20Affected%20Climate%20Change",
+   "durationMs": 86200,
+   "createdAt": 1797649200000
+  },
+  {
+   "id": "nasa-nasa-s-perseverance-rover-captures-puff-whir-zap-s",
+   "account": "aswat.mirrikh",
+   "video": "videos/nasa-nasa-s-perseverance-rover-captures-puff-whir-zap-s.mp4",
+   "thumbnail": "thumbnails/nasa-nasa-s-perseverance-rover-captures-puff-whir-zap-s.jpg",
+   "caption": "رياح ومروحية وطلقات ليزر: أصوات حقيقية سجّلها ميكروفون على المريخ 🎧 #المريخ #علوم\nالمصدر: NASA/JPL-Caltech",
+   "title": "رياح ومروحية وطلقات ليزر",
+   "text": "أصوات حقيقية سجّلها ميكروفون على المريخ 🎧\n#المريخ #علوم\nالمصدر: NASA/JPL-Caltech",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/JPL-20220401-M2020f-0001-Puff%20Whir%20Zap%20New%20Sounds%20from%20Mars",
+   "durationMs": 89367,
+   "createdAt": 1797638400000
   },
   {
    "id": "nasa-nasa-marshall-fires-up-motor-to-prepare-for-moon-l",
@@ -101,8 +844,103 @@
    "video": "videos/nasa-nasa-marshall-fires-up-motor-to-prepare-for-moon-l.mp4",
    "thumbnail": "thumbnails/nasa-nasa-marshall-fires-up-motor-to-prepare-for-moon-l.jpg",
    "caption": "اختبار محرك هجين في مركز مارشال، أبريل 2025. شُغّل 30 مرة استعدادًا لمهمات الهبوط على القمر 🔥 #أرتميس #أخبار_الفضاء\nالمصدر: NASA",
+   "title": "اختبار محرك هجين في مركز مارشال",
+   "text": "أبريل 2025. شُغّل 30 مرة استعدادًا لمهمات الهبوط على القمر 🔥\n#أرتميس #أخبار_الفضاء\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/PSI_Test-ID_28",
    "durationMs": 15933,
-   "createdAt": 1797732000000
+   "createdAt": 1797627600000
+  },
+  {
+   "id": "nasa-europa-clipper-moves-into-jpl-s-space-simulator",
+   "account": "qamar.europa",
+   "video": "videos/nasa-europa-clipper-moves-into-jpl-s-space-simulator.mp4",
+   "thumbnail": "thumbnails/nasa-europa-clipper-moves-into-jpl-s-space-simulator.jpg",
+   "caption": "إدخال يوروبا كليبر إلى غرفة تحاكي الفضاء بارتفاع 26 مترًا تقريبًا (تصوير متسارع، 2024) 🛰️ #يوروبا_كليبر #هندسة\nالمصدر: NASA/JPL-Caltech",
+   "title": "إدخال يوروبا كليبر إلى غرفة تحاكي الفضاء بارتفاع 26 مترًا تقريبًا (تصوير متسارع",
+   "text": "2024) 🛰️\n#يوروبا_كليبر #هندسة\nالمصدر: NASA/JPL-Caltech",
+   "category": "technology",
+   "sourceUrl": "https://images.nasa.gov/details/JPL-20240327-CLIPPRf-0001-Europa%20Clipper%20TVAC%20Timelapse",
+   "durationMs": 30000,
+   "createdAt": 1797616800000
+  },
+  {
+   "id": "wm-kerzenpumpe-saugheber",
+   "account": "mukhtabar.saghir",
+   "video": "videos/wm-kerzenpumpe-saugheber.mp4",
+   "thumbnail": "thumbnails/wm-kerzenpumpe-saugheber.jpg",
+   "caption": "شمعة تنطفئ داخل كأس مقلوب فيرتفع الماء فجأة. برأيك لماذا؟ 🕯️ #فيزياء #تجارب\nالمصدر: Rhetos (CC BY-SA 4.0) – Wikimedia Commons",
+   "title": "شمعة تنطفئ داخل كأس مقلوب فيرتفع الماء فجأة",
+   "text": "برأيك لماذا؟ 🕯️\n#فيزياء #تجارب\nالمصدر: Rhetos (CC BY-SA 4.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerzenpumpe_(Saugheber).webm",
+   "durationMs": 34400,
+   "createdAt": 1797606000000
+  },
+  {
+   "id": "wm-ph-em-mf-demo-70013a-v0130-3d-magnetic-field-demon",
+   "account": "majal.maghnati",
+   "video": "videos/wm-ph-em-mf-demo-70013a-v0130-3d-magnetic-field-demon.mp4",
+   "thumbnail": "thumbnails/wm-ph-em-mf-demo-70013a-v0130-3d-magnetic-field-demon.jpg",
+   "caption": "عشرات الإبر الصغيرة ترسم شكل المجال حول المغناطيس بالأبعاد الثلاثة 🧭 #مغناطيس #فيزياء\nالمصدر: UniServeScienceVIDEO (CC BY 3.0) – Wikimedia Commons",
+   "title": "عشرات الإبر الصغيرة ترسم شكل المجال حول المغناطيس بالأبعاد الثلاثة 🧭",
+   "text": "#مغناطيس #فيزياء\nالمصدر: UniServeScienceVIDEO (CC BY 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:PH_EM_MF_DEMO_70013A_V0130_3D_Magnetic_Field_Demonstrator_Bar_Magnet.webm",
+   "durationMs": 91978,
+   "createdAt": 1797595200000
+  },
+  {
+   "id": "nasa-nasa-telescopes-reveal-an-invisible-infrared-unive",
+   "account": "ayn.telescope",
+   "video": "videos/nasa-nasa-telescopes-reveal-an-invisible-infrared-unive.mp4",
+   "thumbnail": "thumbnails/nasa-nasa-telescopes-reveal-an-invisible-infrared-unive.jpg",
+   "caption": "الكون الذي لا تراه عينك: 40 سنة من تلسكوبات الأشعة تحت الحمراء، وصولًا إلى جيمس ويب 🌌 #جيمس_ويب #علوم\nالمصدر: NASA/JPL-Caltech",
+   "title": "الكون الذي لا تراه عينك",
+   "text": "40 سنة من تلسكوبات الأشعة تحت الحمراء، وصولًا إلى جيمس ويب 🌌\n#جيمس_ويب #علوم\nالمصدر: NASA/JPL-Caltech",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/JPL-20231222-SOLSYSf-0001-NASA%20Telescopes%20Reveal%20Hidden%20Universe",
+   "durationMs": 93141,
+   "createdAt": 1797584400000
+  },
+  {
+   "id": "nasa-rotor-test-high-speed-video-of-ice-shed",
+   "account": "ajniha.tayaran",
+   "video": "videos/nasa-rotor-test-high-speed-video-of-ice-shed.mp4",
+   "thumbnail": "thumbnails/nasa-rotor-test-high-speed-video-of-ice-shed.jpg",
+   "caption": "الجليد يتراكم على شفرات تدور ثم يتطاير عنها، بالتصوير عالي السرعة ❄️ (2023) #طيران #تصوير_بطيء\nالمصدر: NASA",
+   "title": "الجليد يتراكم على شفرات تدور ثم يتطاير عنها",
+   "text": "بالتصوير عالي السرعة ❄️ (2023)\n#طيران #تصوير_بطيء\nالمصدر: NASA",
+   "category": "technology",
+   "sourceUrl": "https://images.nasa.gov/details/Rotor%20Test%20High%20Speed%20Video%20of%20Ice%20Shed",
+   "durationMs": 36867,
+   "createdAt": 1797573600000
+  },
+  {
+   "id": "nasa-hand-pollinating-pepper-plants",
+   "account": "mazraat.fadaa",
+   "video": "videos/nasa-hand-pollinating-pepper-plants.mp4",
+   "thumbnail": "thumbnails/nasa-hand-pollinating-pepper-plants.jpg",
+   "caption": "تلقيح نبات الفلفل بالإصبع على متن المحطة الدولية! رائدة الفضاء ميغان ماك آرثر، سبتمبر 2021 🌶️ #محطة_الفضاء #نباتات\nالمصدر: NASA",
+   "title": "تلقيح نبات الفلفل بالإصبع على متن المحطة الدولية!",
+   "text": "رائدة الفضاء ميغان ماك آرثر، سبتمبر 2021 🌶️\n#محطة_الفضاء #نباتات\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/Plant_Habitat-04_Pollination",
+   "durationMs": 56400,
+   "createdAt": 1797562800000
+  },
+  {
+   "id": "nasa-nasa-s-perseverance-rover-lands-successfully-on-ma",
+   "account": "sath.mirrikh",
+   "video": "videos/nasa-nasa-s-perseverance-rover-lands-successfully-on-ma.mp4",
+   "thumbnail": "thumbnails/nasa-nasa-s-perseverance-rover-lands-successfully-on-ma.jpg",
+   "caption": "لحظة تأكيد هبوط بيرسيفيرانس على المريخ، 18 فبراير 2021 🎉 #المريخ #أرشيف\nالمصدر: NASA/JPL-Caltech",
+   "title": "لحظة تأكيد هبوط بيرسيفيرانس على المريخ",
+   "text": "18 فبراير 2021 🎉\n#المريخ #أرشيف\nالمصدر: NASA/JPL-Caltech",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/JPL-20210218-M2020f-0003-Perseverance%20Landing%20Wrap%20v2",
+   "durationMs": 64700,
+   "createdAt": 1797552000000
   },
   {
    "id": "wm-attraction-and-repulsion-of-magnets",
@@ -110,8 +948,25 @@
    "video": "videos/wm-attraction-and-repulsion-of-magnets.mp4",
    "thumbnail": "thumbnails/wm-attraction-and-repulsion-of-magnets.jpg",
    "caption": "متى يتجاذب المغناطيسان ومتى يتنافران؟ 🧲 #مغناطيس #فيزياء\nالمصدر: Blender IITB (CC BY 3.0) – Wikimedia Commons",
+   "title": "متى يتجاذب المغناطيسان ومتى يتنافران؟",
+   "text": "🧲\n#مغناطيس #فيزياء\nالمصدر: Blender IITB (CC BY 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Attraction_and_Repulsion_of_Magnets.webm",
    "durationMs": 25977,
-   "createdAt": 1797674400000
+   "createdAt": 1797541200000
+  },
+  {
+   "id": "wm-bepicolombo-s-second-mercury-flyby",
+   "account": "jeeran.shams",
+   "video": "videos/wm-bepicolombo-s-second-mercury-flyby.mp4",
+   "thumbnail": "thumbnails/wm-bepicolombo-s-second-mercury-flyby.jpg",
+   "caption": "عطارد عن قرب: 56 صورة التقطتها بيبي كولومبو أثناء مرورها الثاني، 23 يونيو 2022 ☿️ (بدون صوت) #عطارد #علوم\nالمصدر: ESA/BepiColombo/MTM (CC BY-SA 3.0 igo) – Wikimedia Commons",
+   "title": "عطارد عن قرب: 56 صورة التقطتها بيبي كولومبو أثناء مرورها الثاني",
+   "text": "23 يونيو 2022 ☿️ (بدون صوت)\n#عطارد #علوم\nالمصدر: ESA/BepiColombo/MTM (CC BY-SA 3.0 igo) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:BepiColombo%E2%80%99s_second_Mercury_flyby.webm",
+   "durationMs": 66960,
+   "createdAt": 1797530400000
   },
   {
    "id": "nasa-nasa-s-psyche-mission-to-a-metal-rich-asteroid-tea",
@@ -119,8 +974,129 @@
    "video": "videos/nasa-nasa-s-psyche-mission-to-a-metal-rich-asteroid-tea.mp4",
    "thumbnail": "thumbnails/nasa-nasa-s-psyche-mission-to-a-metal-rich-asteroid-tea.jpg",
    "caption": "لماذا تذهب ناسا إلى الكويكب سايكي؟ لأنه قد يكون جزءًا من باطن غني بالمعادن لجرم شبيه بنواة كوكب 🪐 (إعلان المهمة، 2023) #كويكبات #علوم\nالمصدر: NASA/JPL-Caltech",
+   "title": "لماذا تذهب ناسا إلى الكويكب سايكي؟",
+   "text": "لأنه قد يكون جزءًا من باطن غني بالمعادن لجرم شبيه بنواة كوكب 🪐 (إعلان المهمة، 2023)\n#كويكبات #علوم\nالمصدر: NASA/JPL-Caltech",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/JPL-20230929-PSYCHEf-0004-Hype",
    "durationMs": 45100,
-   "createdAt": 1797660000000
+   "createdAt": 1797519600000
+  },
+  {
+   "id": "nasa-flow-boiling-and-condensation-experiment-fbce",
+   "account": "harara.haraka",
+   "video": "videos/nasa-flow-boiling-and-condensation-experiment-fbce.mp4",
+   "thumbnail": "thumbnails/nasa-flow-boiling-and-condensation-experiment-fbce.jpg",
+   "caption": "هكذا يغلي السائل في تجربة على المحطة الدولية: فقاعات صغيرة تكبر حتى تملأ القناة 🫧 (2022) #فيزياء #محطة_الفضاء\nالمصدر: NASA",
+   "title": "هكذا يغلي السائل في تجربة على المحطة الدولية",
+   "text": "فقاعات صغيرة تكبر حتى تملأ القناة 🫧 (2022)\n#فيزياء #محطة_الفضاء\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/fbce_sample1080p",
+   "durationMs": 8100,
+   "createdAt": 1797508800000
+  },
+  {
+   "id": "nasa-near-earth-objects-discovered-to-date-here-s-the-c",
+   "account": "rased.samaa",
+   "video": "videos/nasa-near-earth-objects-discovered-to-date-here-s-the-c.mp4",
+   "thumbnail": "thumbnails/nasa-near-earth-objects-discovered-to-date-here-s-the-c.jpg",
+   "caption": "كم جرمًا قريبًا من الأرض اكتشفنا؟ العدد حتى يونيو 2023 🌠 #كويكبات #علوم\nالمصدر: NASA",
+   "title": "كم جرمًا قريبًا من الأرض اكتشفنا؟",
+   "text": "العدد حتى يونيو 2023 🌠\n#كويكبات #علوم\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/Near-Earth%20Asteroids%20Discovered%20to%20Date%20-%20June%202023%20Video",
+   "durationMs": 73557,
+   "createdAt": 1797498000000
+  },
+  {
+   "id": "wm-superwalking-droplet-webm-480p-vp9-1",
+   "account": "qatarat",
+   "video": "videos/wm-superwalking-droplet-webm-480p-vp9-1.mp4",
+   "thumbnail": "thumbnails/wm-superwalking-droplet-webm-480p-vp9-1.jpg",
+   "caption": "قطرة «تمشي» فوق سطح سائل مهتز، بالتصوير عالي السرعة 🚶 #فيزياء #تصوير_بطيء\nالمصدر: Rahil.valani (CC BY 4.0) – Wikimedia Commons",
+   "title": "قطرة «تمشي» فوق سطح سائل مهتز",
+   "text": "بالتصوير عالي السرعة 🚶\n#فيزياء #تصوير_بطيء\nالمصدر: Rahil.valani (CC BY 4.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superwalking_droplet.webm.480p.vp9_(1).webm",
+   "durationMs": 46167,
+   "createdAt": 1797487200000
+  },
+  {
+   "id": "wm-atomic-orbitals-and-periodic-table-construction",
+   "account": "dharra",
+   "video": "videos/wm-atomic-orbitals-and-periodic-table-construction.mp4",
+   "thumbnail": "thumbnails/wm-atomic-orbitals-and-periodic-table-construction.jpg",
+   "caption": "من شكل المدارات الذرية إلى ترتيب الجدول الدوري ⚛️ الرسوم من toutestquantique.fr #ذرة #كيمياء\nالمصدر: Jubobroff (CC BY-SA 3.0) – Wikimedia Commons",
+   "title": "من شكل المدارات الذرية إلى ترتيب الجدول الدوري ⚛️ الرسوم من toutestquantique.fr",
+   "text": "#ذرة #كيمياء\nالمصدر: Jubobroff (CC BY-SA 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atomic_orbitals_and_periodic_table_construction.ogv",
+   "durationMs": 64000,
+   "createdAt": 1797476400000
+  },
+  {
+   "id": "nasa-nasa-drop-test-of-orion-spacecraft-for-crewed-arte",
+   "account": "ikhtibarat",
+   "video": "videos/nasa-nasa-drop-test-of-orion-spacecraft-for-crewed-arte.mp4",
+   "thumbnail": "thumbnails/nasa-nasa-drop-test-of-orion-spacecraft-for-crewed-arte.jpg",
+   "caption": "إسقاط نموذج من أوريون يزن أكثر من 6 أطنان في حوض ماء لاختبار الهبوط 💦 (2021) #أرتميس #هندسة\nالمصدر: NASA",
+   "title": "إسقاط نموذج من أوريون يزن أكثر من 6 أطنان في حوض ماء لاختبار الهبوط 💦 (2021)",
+   "text": "#أرتميس #هندسة\nالمصدر: NASA",
+   "category": "technology",
+   "sourceUrl": "https://images.nasa.gov/details/NASA%20Drop%20Test%20of%20Orion%20Spacecraft%20for%20Crewed%20Artemis%20Missions",
+   "durationMs": 29567,
+   "createdAt": 1797465600000
+  },
+  {
+   "id": "nasa-osiris-rex-touches-asteroid-bennu",
+   "account": "yawmiyat.bennu",
+   "video": "videos/nasa-osiris-rex-touches-asteroid-bennu.mp4",
+   "thumbnail": "thumbnails/nasa-osiris-rex-touches-asteroid-bennu.jpg",
+   "caption": "20 أكتوبر 2020: لحظة لمس المركبة أوسايرس-ركس سطح الكويكب بينو. دام التلامس نحو 6 ثوانٍ (82 صورة متتابعة، بدون صوت) 🪨 #بينو #كويكبات\nالمصدر: NASA",
+   "title": "20 أكتوبر 2020",
+   "text": "لحظة لمس المركبة أوسايرس-ركس سطح الكويكب بينو. دام التلامس نحو 6 ثوانٍ (82 صورة متتابعة، بدون صوت) 🪨\n#بينو #كويكبات\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/GSFC_20201021_M13745_TAG",
+   "durationMs": 59567,
+   "createdAt": 1797454800000
+  },
+  {
+   "id": "nasa-artemis-spacecraft-launch-abort-simulated-by-nasa",
+   "account": "handasat.sawarikh",
+   "video": "videos/nasa-artemis-spacecraft-launch-abort-simulated-by-nasa.mp4",
+   "thumbnail": "thumbnails/nasa-artemis-spacecraft-launch-abort-simulated-by-nasa.jpg",
+   "caption": "ماذا لو حدث خطر عند الإطلاق؟ محاكاة نظام النجاة الذي يسحب المركبة بعيدًا 🧯 (2021) #أرتميس #هندسة\nالمصدر: NASA",
+   "title": "ماذا لو حدث خطر عند الإطلاق؟",
+   "text": "محاكاة نظام النجاة الذي يسحب المركبة بعيدًا 🧯 (2021)\n#أرتميس #هندسة\nالمصدر: NASA",
+   "category": "technology",
+   "sourceUrl": "https://images.nasa.gov/details/ARC-20211118-AAV3384-SC21-LaunchAbortVisualization-NASAWeb-1080p24",
+   "durationMs": 24000,
+   "createdAt": 1797444000000
+  },
+  {
+   "id": "wm-gallium-drops",
+   "account": "maadan.ghalium",
+   "video": "videos/wm-gallium-drops.mp4",
+   "thumbnail": "thumbnails/wm-gallium-drops.jpg",
+   "caption": "قطرات غاليوم صغيرة تندمج مع بعضها 💧 #غاليوم #كيمياء\nالمصدر: Tavo Romann (CC BY-SA 4.0) – Wikimedia Commons",
+   "title": "قطرات غاليوم صغيرة تندمج مع بعضها 💧",
+   "text": "#غاليوم #كيمياء\nالمصدر: Tavo Romann (CC BY-SA 4.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallium_drops.ogv",
+   "durationMs": 9813,
+   "createdAt": 1797433200000
+  },
+  {
+   "id": "nasa-tess-discovers-its-tiniest-world-to-date-l-98-59b",
+   "account": "kawakib.baeeda",
+   "video": "videos/nasa-tess-discovers-its-tiniest-world-to-date-l-98-59b.mp4",
+   "thumbnail": "thumbnails/nasa-tess-discovers-its-tiniest-world-to-date-l-98-59b.jpg",
+   "caption": "L 98-59b: كوكب حجمه بين المريخ والأرض، وكان أصغر ما اكتشفه القمر TESS حتى 2019 🪐 (رسم تخيلي، بدون صوت) #كواكب #علوم\nالمصدر: NASA",
+   "title": "L 98-59b: كوكب حجمه بين المريخ والأرض",
+   "text": "وكان أصغر ما اكتشفه القمر TESS حتى 2019 🪐 (رسم تخيلي، بدون صوت)\n#كواكب #علوم\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/GSFC_20190627_TESS_m13223_L98-59b_Full_Rotation",
+   "durationMs": 30033,
+   "createdAt": 1797422400000
   },
   {
    "id": "nasa-sls-built-to-explore-020922-v5-0077",
@@ -128,8 +1104,51 @@
    "video": "videos/nasa-sls-built-to-explore-020922-v5-0077.mp4",
    "thumbnail": "thumbnails/nasa-sls-built-to-explore-020922-v5-0077.jpg",
    "caption": "صاروخ SLS الذي بُني لإرسال البشر إلى القمر وما بعده 🌙 (فيديو من فبراير 2022) #أرتميس #صواريخ\nالمصدر: NASA",
+   "title": "صاروخ SLS الذي بُني لإرسال البشر إلى القمر وما بعده 🌙 (فيديو من فبراير 2022)",
+   "text": "#أرتميس #صواريخ\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/SLS-Built-to-Explore-020922_V5_0077",
    "durationMs": 30144,
-   "createdAt": 1797588000000
+   "createdAt": 1797411600000
+  },
+  {
+   "id": "wm-ph-em-in-demo-70029a-v0121-suspended-magnet-and-ri",
+   "account": "majal.maghnati",
+   "video": "videos/wm-ph-em-in-demo-70029a-v0121-suspended-magnet-and-ri.mp4",
+   "thumbnail": "thumbnails/wm-ph-em-in-demo-70029a-v0121-suspended-magnet-and-ri.jpg",
+   "caption": "مغناطيس معلّق وحلقات معدنية: تجربة لقانون لنز 🔁 #مغناطيس #فيزياء\nالمصدر: UniServeScienceVIDEO (CC BY 3.0) – Wikimedia Commons",
+   "title": "مغناطيس معلّق وحلقات معدنية",
+   "text": "تجربة لقانون لنز 🔁\n#مغناطيس #فيزياء\nالمصدر: UniServeScienceVIDEO (CC BY 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:PH_EM_IN_DEMO_70029A_V0121_Suspended_Magnet_and_Rings_Lenzs_Law.webm",
+   "durationMs": 81340,
+   "createdAt": 1797400800000
+  },
+  {
+   "id": "nasa-t-60-seconds-with-jessica-meir",
+   "account": "yawmiyat.raed",
+   "video": "videos/nasa-t-60-seconds-with-jessica-meir.mp4",
+   "thumbnail": "thumbnails/nasa-t-60-seconds-with-jessica-meir.jpg",
+   "caption": "60 ثانية من الأسئلة السريعة مع رائدة الفضاء جيسيكا مير قبل انطلاقها إلى المحطة الدولية عام 2019 ⏱️ (بالإنجليزية) #رواد_الفضاء #محطة_الفضاء\nالمصدر: NASA",
+   "title": "60 ثانية من الأسئلة السريعة مع رائدة الفضاء جيسيكا مير قبل انطلاقها إلى المحطة الدولية عام 2019…",
+   "text": "60 ثانية من الأسئلة السريعة مع رائدة الفضاء جيسيكا مير قبل انطلاقها إلى المحطة الدولية عام 2019 ⏱️ (بالإنجليزية)\n#رواد_الفضاء #محطة_الفضاء\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/jsc2019m000512_T-60_Seconds_with_Jessica_Meir_MP4",
+   "durationMs": 76800,
+   "createdAt": 1797390000000
+  },
+  {
+   "id": "nasa-nasa-s-perseverance-rover-s-first-360-view-of-mars",
+   "account": "layl.mirrikh",
+   "video": "videos/nasa-nasa-s-perseverance-rover-s-first-360-view-of-mars.mp4",
+   "thumbnail": "thumbnails/nasa-nasa-s-perseverance-rover-s-first-360-view-of-mars.jpg",
+   "caption": "أول مشهد 360 درجة من موقع هبوط بيرسيفيرانس في فوهة جيزيرو، فبراير 2021 🔴 #المريخ #أرشيف\nالمصدر: NASA/JPL-Caltech",
+   "title": "أول مشهد 360 درجة من موقع هبوط بيرسيفيرانس في فوهة جيزيرو",
+   "text": "فبراير 2021 🔴\n#المريخ #أرشيف\nالمصدر: NASA/JPL-Caltech",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/JPL-20210222-M2020f-0002-NASA%E2%80%99S%20Perseverance%20Rover%E2%80%99s%20First%20360%20View%20of%20Mars",
+   "durationMs": 30167,
+   "createdAt": 1797379200000
   },
   {
    "id": "wm-2023-ozone-hole-update",
@@ -137,8 +1156,103 @@
    "video": "videos/wm-2023-ozone-hole-update.mp4",
    "thumbnail": "thumbnails/wm-2023-ozone-hole-update.jpg",
    "caption": "ثقب الأوزون فوق القطب الجنوبي بلغ 26 مليون كم² في 21 سبتمبر 2023، وهو في المرتبة 16 من حيث الحجم منذ 1979 🛡️ (بدون صوت) #أوزون #مناخ\nالمصدر: NASA Goddard",
+   "title": "ثقب الأوزون فوق القطب الجنوبي بلغ 26 مليون كم² في 21 سبتمبر 2023",
+   "text": "وهو في المرتبة 16 من حيث الحجم منذ 1979 🛡️ (بدون صوت)\n#أوزون #مناخ\nالمصدر: NASA Goddard",
+   "category": "environment",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Ozone_Hole_Update.webm",
    "durationMs": 34868,
-   "createdAt": 1797559200000
+   "createdAt": 1797368400000
+  },
+  {
+   "id": "nasa-first-likely-marsquake-heard-by-nasa-s-insight",
+   "account": "aswat.mirrikh",
+   "video": "videos/nasa-first-likely-marsquake-heard-by-nasa-s-insight.mp4",
+   "thumbnail": "thumbnails/nasa-first-likely-marsquake-heard-by-nasa-s-insight.jpg",
+   "caption": "هكذا «سمعنا» أول زلزال مرجّح على المريخ، 6 أبريل 2019 🎧 #المريخ #زلازل\nالمصدر: NASA/JPL-Caltech",
+   "title": "هكذا «سمعنا» أول زلزال مرجّح على المريخ",
+   "text": "6 أبريل 2019 🎧\n#المريخ #زلازل\nالمصدر: NASA/JPL-Caltech",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/JPL-20190423-INSIGHf-0001-First%20Likely%20Marsquake%20Heard%20by%20NASAs%20InSight",
+   "durationMs": 69845,
+   "createdAt": 1797357600000
+  },
+  {
+   "id": "nasa-space-is-spicier-peppers-growing-on-station",
+   "account": "mazraat.fadaa",
+   "video": "videos/nasa-space-is-spicier-peppers-growing-on-station.mp4",
+   "thumbnail": "thumbnails/nasa-space-is-spicier-peppers-growing-on-station.jpg",
+   "caption": "يوليو 2021: بدء زراعة 48 بذرة فلفل حار على المحطة الدولية، من أطول تجارب النبات هناك 🌶️ #محطة_الفضاء #نباتات\nالمصدر: NASA",
+   "title": "يوليو 2021: بدء زراعة 48 بذرة فلفل حار على المحطة الدولية",
+   "text": "من أطول تجارب النبات هناك 🌶️\n#محطة_الفضاء #نباتات\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/KSC-20210713-VP-MWC01-001-PEPPERS-3277958",
+   "durationMs": 66800,
+   "createdAt": 1797346800000
+  },
+  {
+   "id": "nasa-how-new-nasa-tech-could-help-fight-fires",
+   "account": "taqniya.nas",
+   "video": "videos/nasa-how-new-nasa-tech-could-help-fight-fires.mp4",
+   "thumbnail": "thumbnails/nasa-how-new-nasa-tech-could-help-fight-fires.jpg",
+   "caption": "طائرات مسيّرة تساعد في مكافحة حرائق الغابات: مشروع STEReO 🔥 (2021، بالإنجليزية) #تقنية #مسيرات\nالمصدر: NASA",
+   "title": "طائرات مسيّرة تساعد في مكافحة حرائق الغابات",
+   "text": "مشروع STEReO 🔥 (2021، بالإنجليزية)\n#تقنية #مسيرات\nالمصدر: NASA",
+   "category": "technology",
+   "sourceUrl": "https://images.nasa.gov/details/ARC-20210729-AAV3350-STEReO-CalFireTest-ReporterPkg-NASAWeb-1080p",
+   "durationMs": 89000,
+   "createdAt": 1797336000000
+  },
+  {
+   "id": "wm-barking-dog-reaction",
+   "account": "tafaul",
+   "video": "videos/wm-barking-dog-reaction.mp4",
+   "thumbnail": "thumbnails/wm-barking-dog-reaction.jpg",
+   "caption": "تفاعل «الكلب النابح» بين ثاني كبريتيد الكربون وأكسيد النيتروجين. ⚠️ مواد خطرة، للمشاهدة فقط #كيمياء #تجارب\nالمصدر: Maxim Bilovitskiy (CC BY-SA 4.0) – Wikimedia Commons",
+   "title": "تفاعل «الكلب النابح» بين ثاني كبريتيد الكربون وأكسيد النيتروجين",
+   "text": "⚠️ مواد خطرة، للمشاهدة فقط\n#كيمياء #تجارب\nالمصدر: Maxim Bilovitskiy (CC BY-SA 4.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barking_Dog_Reaction.webm",
+   "durationMs": 23880,
+   "createdAt": 1797325200000
+  },
+  {
+   "id": "wm-heat-demagnetize",
+   "account": "maaden",
+   "video": "videos/wm-heat-demagnetize.mp4",
+   "thumbnail": "thumbnails/wm-heat-demagnetize.jpg",
+   "caption": "ماذا تفعل الحرارة بالمغناطيس؟ شاهد متى يفقد قوته 🔥 #مغناطيس #معادن\nالمصدر: Alejandro Garcia (CC BY 3.0) – Wikimedia Commons",
+   "title": "ماذا تفعل الحرارة بالمغناطيس؟",
+   "text": "شاهد متى يفقد قوته 🔥\n#مغناطيس #معادن\nالمصدر: Alejandro Garcia (CC BY 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heat_Demagnetize.webm",
+   "durationMs": 19135,
+   "createdAt": 1797314400000
+  },
+  {
+   "id": "nasa-is-nasa-mining-asteroids-we-asked-a-nasa-expert",
+   "account": "rased.samaa",
+   "video": "videos/nasa-is-nasa-mining-asteroids-we-asked-a-nasa-expert.mp4",
+   "thumbnail": "thumbnails/nasa-is-nasa-mining-asteroids-we-asked-a-nasa-expert.jpg",
+   "caption": "هل تُعدِّن ناسا الكويكبات؟ الجواب: لا، لكنها تدرسها، وقد يفيد هذا العلم البشر مستقبلًا ⛏️ (بالإنجليزية) #كويكبات #علوم\nالمصدر: NASA",
+   "title": "هل تُعدِّن ناسا الكويكبات؟",
+   "text": "الجواب: لا، لكنها تدرسها، وقد يفيد هذا العلم البشر مستقبلًا ⛏️ (بالإنجليزية)\n#كويكبات #علوم\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/Is%20NASA%20Mining%20Asteroids_%20-%20Horizontal%20Video",
+   "durationMs": 57500,
+   "createdAt": 1797303600000
+  },
+  {
+   "id": "nasa-the-universe-s-first-molecule-is-found-at-last",
+   "account": "daw.juzayat",
+   "video": "videos/nasa-the-universe-s-first-molecule-is-found-at-last.mp4",
+   "thumbnail": "thumbnails/nasa-the-universe-s-first-molecule-is-found-at-last.jpg",
+   "caption": "العثور أخيرًا على أول نوع من الجزيئات تكوّن في الكون: هيدريد الهيليوم ⚛️ (2019) #كيمياء #علوم\nالمصدر: NASA",
+   "title": "العثور أخيرًا على أول نوع من الجزيئات تكوّن في الكون",
+   "text": "هيدريد الهيليوم ⚛️ (2019)\n#كيمياء #علوم\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/ARC-20190417-AAV3194-SOFIA-HeHMolecule-NarratedAnimation-NASAWeb",
+   "durationMs": 83467,
+   "createdAt": 1797292800000
   },
   {
    "id": "nasa-scientists-uncover-origins-of-dynamic-jets-on-sun",
@@ -146,8 +1260,103 @@
    "video": "videos/nasa-scientists-uncover-origins-of-dynamic-jets-on-sun.mp4",
    "thumbnail": "thumbnails/nasa-scientists-uncover-origins-of-dynamic-jets-on-sun.jpg",
    "caption": "نفاثات على سطح الشمس كما رصدها القمر IRIS. قد يصل عددها إلى 10 ملايين في اللحظة الواحدة ☀️ (بدون صوت) #الشمس #علوم\nالمصدر: NASA",
+   "title": "نفاثات على سطح الشمس كما رصدها القمر IRIS",
+   "text": "قد يصل عددها إلى 10 ملايين في اللحظة الواحدة ☀️ (بدون صوت)\n#الشمس #علوم\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/GSFC_20170622_IRIS_m12604_Spicules",
    "durationMs": 9600,
-   "createdAt": 1797501600000
+   "createdAt": 1797282000000
+  },
+  {
+   "id": "nasa-nasa-s-view-of-pine-island-glacier-s-latest-iceber",
+   "account": "tabaqat.ozone",
+   "video": "videos/nasa-nasa-s-view-of-pine-island-glacier-s-latest-iceber.mp4",
+   "thumbnail": "thumbnails/nasa-nasa-s-view-of-pine-island-glacier-s-latest-iceber.jpg",
+   "caption": "جبل جليدي ضخم ينفصل عن نهر باين آيلاند في القطب الجنوبي 🧊 (2018، بدون صوت) #جليد #مناخ\nالمصدر: NASA",
+   "title": "جبل جليدي ضخم ينفصل عن نهر باين آيلاند في القطب الجنوبي 🧊 (2018",
+   "text": "بدون صوت)\n#جليد #مناخ\nالمصدر: NASA",
+   "category": "environment",
+   "sourceUrl": "https://images.nasa.gov/details/GSFC_20181108_PIG_m13110_Iceberg",
+   "durationMs": 46867,
+   "createdAt": 1797271200000
+  },
+  {
+   "id": "wm-woods-metal-melting",
+   "account": "maaden",
+   "video": "videos/wm-woods-metal-melting.mp4",
+   "thumbnail": "thumbnails/wm-woods-metal-melting.jpg",
+   "caption": "سبيكة وود: معدن ينصهر داخل حمّام ماء ساخن 🔩 #معادن #تجارب\nالمصدر: Hugo (CC BY-SA 4.0) – Wikimedia Commons",
+   "title": "سبيكة وود: معدن ينصهر داخل حمّام ماء ساخن 🔩",
+   "text": "#معادن #تجارب\nالمصدر: Hugo (CC BY-SA 4.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woods-metal-melting.webm",
+   "durationMs": 55893,
+   "createdAt": 1797260400000
+  },
+  {
+   "id": "nasa-nasa-s-drone-traffic-management-system-completes-f",
+   "account": "robotat.bahr",
+   "video": "videos/nasa-nasa-s-drone-traffic-management-system-completes-f.mp4",
+   "thumbnail": "thumbnails/nasa-nasa-s-drone-traffic-management-system-completes-f.jpg",
+   "caption": "كيف تطير مئات المسيّرات بأمان في سماء المدينة؟ نظام لإدارة حركتها 🚦 (2021، بالإنجليزية) #مسيرات #تقنية\nالمصدر: NASA",
+   "title": "كيف تطير مئات المسيّرات بأمان في سماء المدينة؟",
+   "text": "نظام لإدارة حركتها 🚦 (2021، بالإنجليزية)\n#مسيرات #تقنية\nالمصدر: NASA",
+   "category": "technology",
+   "sourceUrl": "https://images.nasa.gov/details/ARC-20210216-AAV3307-UTM-TCL4Wrap-Shareable-NASAWeb",
+   "durationMs": 88633,
+   "createdAt": 1797249600000
+  },
+  {
+   "id": "nasa-the-hardware-for-nasa-s-artemis-i-mission-comes-to",
+   "account": "handasat.sawarikh",
+   "video": "videos/nasa-the-hardware-for-nasa-s-artemis-i-mission-comes-to.mp4",
+   "thumbnail": "thumbnails/nasa-the-hardware-for-nasa-s-artemis-i-mission-comes-to.jpg",
+   "caption": "كيف تجمّعت أجزاء صاروخ أرتميس 1 من أعلاه إلى أسفله؟ (فيديو من 2019، بدون صوت) 🚀 #أرتميس #هندسة\nالمصدر: NASA",
+   "title": "كيف تجمّعت أجزاء صاروخ أرتميس 1 من أعلاه إلى أسفله؟",
+   "text": "(فيديو من 2019، بدون صوت) 🚀\n#أرتميس #هندسة\nالمصدر: NASA",
+   "category": "technology",
+   "sourceUrl": "https://images.nasa.gov/details/MSFC_SLS_ArtemisI_Progress-60secs",
+   "durationMs": 59967,
+   "createdAt": 1797238800000
+  },
+  {
+   "id": "wm-orze-sek-z-mno-stwem-pe-cherztko-w",
+   "account": "taht.adasa",
+   "video": "videos/wm-orze-sek-z-mno-stwem-pe-cherztko-w.mp4",
+   "thumbnail": "thumbnails/wm-orze-sek-z-mno-stwem-pe-cherztko-w.jpg",
+   "caption": "كائن وحيد الخلية من الهدبيات تحت المجهر 🔬 #مجهر #أحياء\nالمصدر: MajkiAngelo (CC BY 4.0) – Wikimedia Commons",
+   "title": "كائن وحيد الخلية من الهدبيات تحت المجهر 🔬",
+   "text": "#مجهر #أحياء\nالمصدر: MajkiAngelo (CC BY 4.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orz%C4%99sek_z_mn%C3%B3stwem_p%C4%99cherztk%C3%B3w.webm",
+   "durationMs": 14763,
+   "createdAt": 1797228000000
+  },
+  {
+   "id": "nasa-asteroid-bennu-sample-site-flyovers",
+   "account": "yawmiyat.bennu",
+   "video": "videos/nasa-asteroid-bennu-sample-site-flyovers.mp4",
+   "thumbnail": "thumbnails/nasa-asteroid-bennu-sample-site-flyovers.jpg",
+   "caption": "تحليق فوق سطح بينو: توقّع العلماء سطحًا كالرمل، فوجدوا صخورًا بحجم البيوت 🪨 (2019، بدون صوت) #بينو #كويكبات\nالمصدر: NASA",
+   "title": "تحليق فوق سطح بينو",
+   "text": "توقّع العلماء سطحًا كالرمل، فوجدوا صخورًا بحجم البيوت 🪨 (2019، بدون صوت)\n#بينو #كويكبات\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/GSFC_20191212_M4771_site_flyovers",
+   "durationMs": 77100,
+   "createdAt": 1797217200000
+  },
+  {
+   "id": "nasa-icesat-2-measures-sea-ice-thickness",
+   "account": "jaleed.qutb",
+   "video": "videos/nasa-icesat-2-measures-sea-ice-thickness.mp4",
+   "thumbnail": "thumbnails/nasa-icesat-2-measures-sea-ice-thickness.jpg",
+   "caption": "كيف يقيس قمر صناعي سماكة جليد البحر؟ عُشر الجليد تقريبًا فقط يظهر فوق الماء 🛰️ (2018، بدون صوت) #جليد #علوم\nالمصدر: NASA",
+   "title": "كيف يقيس قمر صناعي سماكة جليد البحر؟",
+   "text": "عُشر الجليد تقريبًا فقط يظهر فوق الماء 🛰️ (2018، بدون صوت)\n#جليد #علوم\nالمصدر: NASA",
+   "category": "environment",
+   "sourceUrl": "https://images.nasa.gov/details/GSFC_20180822_ICESat2_m13049_SEAICE",
+   "durationMs": 49133,
+   "createdAt": 1797206400000
   },
   {
    "id": "wm-bimetal-coil-reacts-to-lighter",
@@ -155,8 +1364,51 @@
    "video": "videos/wm-bimetal-coil-reacts-to-lighter.mp4",
    "thumbnail": "thumbnails/wm-bimetal-coil-reacts-to-lighter.jpg",
    "caption": "ملف ثنائي المعدن من ميزان حرارة: ينفتح مع لهب الولاعة ثم يعود عندما تبتعد 🔥 #فيزياء #تجارب\nالمصدر: Hustvedt (CC BY-SA 3.0) – Wikimedia Commons",
+   "title": "ملف ثنائي المعدن من ميزان حرارة",
+   "text": "ينفتح مع لهب الولاعة ثم يعود عندما تبتعد 🔥\n#فيزياء #تجارب\nالمصدر: Hustvedt (CC BY-SA 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bimetal_coil_reacts_to_lighter.ogv",
    "durationMs": 32567,
-   "createdAt": 1797444000000
+   "createdAt": 1797195600000
+  },
+  {
+   "id": "wm-supercontinuum-for-gradually-increasing-laser-inte",
+   "account": "daw.juzayat",
+   "video": "videos/wm-supercontinuum-for-gradually-increasing-laser-inte.mp4",
+   "thumbnail": "thumbnails/wm-supercontinuum-for-gradually-increasing-laser-inte.jpg",
+   "caption": "ليزر يدخل أليافًا بصرية فيخرج طيفًا واسعًا من الألوان كلما زادت شدته 🌈 #ليزر #فيزياء\nالمصدر: Denysbondar (CC BY-SA 3.0) – Wikimedia Commons",
+   "title": "ليزر يدخل أليافًا بصرية فيخرج طيفًا واسعًا من الألوان كلما زادت شدته 🌈",
+   "text": "#ليزر #فيزياء\nالمصدر: Denysbondar (CC BY-SA 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Supercontinuum_for_gradually_increasing_laser_intensity.ogv",
+   "durationMs": 52036,
+   "createdAt": 1797184800000
+  },
+  {
+   "id": "nasa-gpm-sees-hurricane-matthew-s-life-cycle",
+   "account": "taqs.alard",
+   "video": "videos/nasa-gpm-sees-hurricane-matthew-s-life-cycle.mp4",
+   "thumbnail": "thumbnails/nasa-gpm-sees-hurricane-matthew-s-life-cycle.jpg",
+   "caption": "من الأرشيف، 2016: دورة حياة الإعصار ماثيو كما رصدتها الأقمار الصناعية 🌀 (بدون صوت) #أعاصير #أرشيف\nالمصدر: NASA",
+   "title": "من الأرشيف، 2016",
+   "text": "دورة حياة الإعصار ماثيو كما رصدتها الأقمار الصناعية 🌀 (بدون صوت)\n#أعاصير #أرشيف\nالمصدر: NASA",
+   "category": "environment",
+   "sourceUrl": "https://images.nasa.gov/details/GSFC_20161017_GPM_m12391_Matthew_Wrap",
+   "durationMs": 88167,
+   "createdAt": 1797174000000
+  },
+  {
+   "id": "nasa-testing-air-taxis-drones-and-more-with-nasa-s-mult",
+   "account": "taqniya.nas",
+   "video": "videos/nasa-testing-air-taxis-drones-and-more-with-nasa-s-mult.mp4",
+   "thumbnail": "thumbnails/nasa-testing-air-taxis-drones-and-more-with-nasa-s-mult.jpg",
+   "caption": "اختبار تصاميم التاكسي الطائر في نفق الرياح 🚕 (2019، بالإنجليزية) #طيران #تقنية\nالمصدر: NASA",
+   "title": "اختبار تصاميم التاكسي الطائر في نفق الرياح 🚕 (2019",
+   "text": "بالإنجليزية)\n#طيران #تقنية\nالمصدر: NASA",
+   "category": "technology",
+   "sourceUrl": "https://images.nasa.gov/details/ARC-20191204-AAV3241-Multirotor-WindTunnel-TestRun-NASAWeb",
+   "durationMs": 73733,
+   "createdAt": 1797163200000
   },
   {
    "id": "nasa-scientists-uncover-origins-of-dynamic-jets-on-sun--2",
@@ -164,8 +1416,51 @@
    "video": "videos/nasa-scientists-uncover-origins-of-dynamic-jets-on-sun--2.mp4",
    "thumbnail": "thumbnails/nasa-scientists-uncover-origins-of-dynamic-jets-on-sun--2.jpg",
    "caption": "نفاثات الشمس نفسها من مرصد SDO. تندفع بسرعة تصل إلى 60 ميلًا في الثانية قبل أن تنهار ☀️ (بدون صوت) #الشمس #علوم\nالمصدر: NASA",
+   "title": "نفاثات الشمس نفسها من مرصد SDO",
+   "text": "تندفع بسرعة تصل إلى 60 ميلًا في الثانية قبل أن تنهار ☀️ (بدون صوت)\n#الشمس #علوم\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/GSFC_20170622_SDO_m12406_Spicules",
    "durationMs": 16700,
-   "createdAt": 1797415200000
+   "createdAt": 1797152400000
+  },
+  {
+   "id": "wm-fly-over-dwarf-planet-ceres",
+   "account": "kharaet.fadaa",
+   "video": "videos/wm-fly-over-dwarf-planet-ceres.mp4",
+   "thumbnail": "thumbnails/wm-fly-over-dwarf-planet-ceres.jpg",
+   "caption": "تحليق فوق الكوكب القزم سيريس من صور المركبة دون 🌑 (بدون صوت) #سيريس #خرائط\nالمصدر: APOD Videos (CC BY 3.0) – Wikimedia Commons",
+   "title": "تحليق فوق الكوكب القزم سيريس من صور المركبة دون 🌑 (بدون صوت)",
+   "text": "#سيريس #خرائط\nالمصدر: APOD Videos (CC BY 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fly_Over_Dwarf_Planet_Ceres.webm",
+   "durationMs": 70804,
+   "createdAt": 1797141600000
+  },
+  {
+   "id": "nasa-mobile-launcher-move-for-hurricane-preparations",
+   "account": "awasef",
+   "video": "videos/nasa-mobile-launcher-move-for-hurricane-preparations.mp4",
+   "thumbnail": "thumbnails/nasa-mobile-launcher-move-for-hurricane-preparations.jpg",
+   "caption": "من الأرشيف، 30 أغسطس 2019: نقل منصة إطلاق بارتفاع يقارب 400 قدم إلى الداخل قبل وصول الإعصار دوريان 🌀 #أعاصير #أرشيف\nالمصدر: NASA",
+   "title": "من الأرشيف، 30 أغسطس 2019",
+   "text": "نقل منصة إطلاق بارتفاع يقارب 400 قدم إلى الداخل قبل وصول الإعصار دوريان 🌀\n#أعاصير #أرشيف\nالمصدر: NASA",
+   "category": "environment",
+   "sourceUrl": "https://images.nasa.gov/details/KSC-20190830-MH-GEB01_0001-ML_Move_for_Hurricane_Prep-3230279",
+   "durationMs": 54700,
+   "createdAt": 1797130800000
+  },
+  {
+   "id": "nasa-sea-level-rise-accelerates-over-time",
+   "account": "nazra.madar",
+   "video": "videos/nasa-sea-level-rise-accelerates-over-time.mp4",
+   "thumbnail": "thumbnails/nasa-sea-level-rise-accelerates-over-time.jpg",
+   "caption": "ارتفاع البحار يتسارع: قد يبلغ 65 سم بحلول 2100 وفق دراسة لبيانات 25 سنة 🌊 (2018، بدون صوت) #مناخ #بحار\nالمصدر: NASA",
+   "title": "ارتفاع البحار يتسارع",
+   "text": "قد يبلغ 65 سم بحلول 2100 وفق دراسة لبيانات 25 سنة 🌊 (2018، بدون صوت)\n#مناخ #بحار\nالمصدر: NASA",
+   "category": "environment",
+   "sourceUrl": "https://images.nasa.gov/details/GSFC_20180213_SeaLevelRise_m12849_Acceleration",
+   "durationMs": 56600,
+   "createdAt": 1797120000000
   },
   {
    "id": "nasa-record-breaking-climate-trends-2016-rising-tempera",
@@ -173,8 +1468,25 @@
    "video": "videos/nasa-record-breaking-climate-trends-2016-rising-tempera.mp4",
    "thumbnail": "thumbnails/nasa-record-breaking-climate-trends-2016-rising-tempera.jpg",
    "caption": "من الأرشيف، 2016: كل شهر من الأشهر الستة الأولى كان الأدفأ عالميًا مقارنة بمثيله منذ 1880 🌡️ (بدون صوت) #مناخ #أرشيف\nالمصدر: NASA",
+   "title": "من الأرشيف، 2016",
+   "text": "كل شهر من الأشهر الستة الأولى كان الأدفأ عالميًا مقارنة بمثيله منذ 1880 🌡️ (بدون صوت)\n#مناخ #أرشيف\nالمصدر: NASA",
+   "category": "environment",
+   "sourceUrl": "https://images.nasa.gov/details/GSFC_20160719_SeaIce_m12306_Climate",
    "durationMs": 47367,
-   "createdAt": 1797386400000
+   "createdAt": 1797109200000
+  },
+  {
+   "id": "nasa-one-water-powered-nasa-spacecraft-commands-another",
+   "account": "ikhtibarat",
+   "video": "videos/nasa-one-water-powered-nasa-spacecraft-commands-another.mp4",
+   "thumbnail": "thumbnails/nasa-one-water-powered-nasa-spacecraft-commands-another.jpg",
+   "caption": "قمران صناعيان بحجم علبة مناديل يتحدثان معًا، والدفع بالماء! 💧 (رسوم متحركة، 2019) #أقمار_صناعية #تقنية\nالمصدر: NASA",
+   "title": "قمران صناعيان بحجم علبة مناديل يتحدثان معًا",
+   "text": "والدفع بالماء! 💧 (رسوم متحركة، 2019)\n#أقمار_صناعية #تقنية\nالمصدر: NASA",
+   "category": "technology",
+   "sourceUrl": "https://images.nasa.gov/details/ARC-20190801-AAV3211-OCSD-OrbitalManeuver-NASAWeb",
+   "durationMs": 47317,
+   "createdAt": 1797098400000
   },
   {
    "id": "nasa-osiris-rex-asteroid-bennu-sample-site-finalists",
@@ -182,8 +1494,25 @@
    "video": "videos/nasa-osiris-rex-asteroid-bennu-sample-site-finalists.mp4",
    "thumbnail": "thumbnails/nasa-osiris-rex-asteroid-bennu-sample-site-finalists.jpg",
    "caption": "أربعة مواقع مرشّحة لأخذ عينة من الكويكب بينو، وكلها تحمل أسماء طيور موجودة في مصر 🐦 (2019، بدون صوت) #بينو #خرائط\nالمصدر: NASA",
+   "title": "أربعة مواقع مرشّحة لأخذ عينة من الكويكب بينو",
+   "text": "وكلها تحمل أسماء طيور موجودة في مصر 🐦 (2019، بدون صوت)\n#بينو #خرائط\nالمصدر: NASA",
+   "category": "science",
+   "sourceUrl": "https://images.nasa.gov/details/GSFC_20190812_OSIRIS_REx_m4744_Bennu_Sites",
    "durationMs": 23000,
-   "createdAt": 1797372000000
+   "createdAt": 1797087600000
+  },
+  {
+   "id": "wm-comet-ison-being-destroyed-by-the-sun",
+   "account": "jeeran.shams",
+   "video": "videos/wm-comet-ison-being-destroyed-by-the-sun.mp4",
+   "thumbnail": "thumbnails/wm-comet-ison-being-destroyed-by-the-sun.jpg",
+   "caption": "المذنب آيسون وهو يتفكك قرب الشمس، كما رصده المرصد SOHO ☄️ (بدون صوت) #مذنبات #الشمس\nالمصدر: APOD Videos (CC BY 3.0) – Wikimedia Commons",
+   "title": "المذنب آيسون وهو يتفكك قرب الشمس",
+   "text": "كما رصده المرصد SOHO ☄️ (بدون صوت)\n#مذنبات #الشمس\nالمصدر: APOD Videos (CC BY 3.0) – Wikimedia Commons",
+   "category": "science",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Comet_ISON_Being_Destroyed_by_the_Sun.webm",
+   "durationMs": 13208,
+   "createdAt": 1797076800000
   },
   {
    "id": "nasa-nasa-calculates-matthew-s-heavy-rains-close-up",
@@ -191,8 +1520,25 @@
    "video": "videos/nasa-nasa-calculates-matthew-s-heavy-rains-close-up.mp4",
    "thumbnail": "thumbnails/nasa-nasa-calculates-matthew-s-heavy-rains-close-up.jpg",
    "caption": "من الأرشيف، 2016: تقدير أمطار الإعصار ماثيو خلال سبعة أيام من بيانات الأقمار الصناعية 🌧️ (بدون صوت) #أعاصير #أرشيف\nالمصدر: NASA",
+   "title": "من الأرشيف، 2016",
+   "text": "تقدير أمطار الإعصار ماثيو خلال سبعة أيام من بيانات الأقمار الصناعية 🌧️ (بدون صوت)\n#أعاصير #أرشيف\nالمصدر: NASA",
+   "category": "environment",
+   "sourceUrl": "https://images.nasa.gov/details/GSFC_20161007_IMERG_m12389_HeavyRains",
    "durationMs": 26167,
-   "createdAt": 1797357600000
+   "createdAt": 1797066000000
+  },
+  {
+   "id": "nasa-solar-highlights-of-2018",
+   "account": "nazra.madar",
+   "video": "videos/nasa-solar-highlights-of-2018.mp4",
+   "thumbnail": "thumbnails/nasa-solar-highlights-of-2018.jpg",
+   "caption": "نموذج ثلاثي الأبعاد لانفجار شمسي وموجته الصادمة، مبني على رصد ثلاثة أقمار صناعية ☀️ (بدون صوت) #الشمس #طقس_الفضاء\nالمصدر: NASA",
+   "title": "نموذج ثلاثي الأبعاد لانفجار شمسي وموجته الصادمة",
+   "text": "مبني على رصد ثلاثة أقمار صناعية ☀️ (بدون صوت)\n#الشمس #طقس_الفضاء\nالمصدر: NASA",
+   "category": "environment",
+   "sourceUrl": "https://images.nasa.gov/details/GSFC_20180309_CME_m12890_3DCME",
+   "durationMs": 25467,
+   "createdAt": 1797055200000
   },
   {
    "id": "nasa-ten-year-gap-in-major-hurricanes-continues-drought",
@@ -200,8 +1546,12 @@
    "video": "videos/nasa-ten-year-gap-in-major-hurricanes-continues-drought.mp4",
    "thumbnail": "thumbnails/nasa-ten-year-gap-in-major-hurricanes-continues-drought.jpg",
    "caption": "من الأرشيف، مايو 2016: عشر سنوات دون وصول إعصار كبير إلى اليابسة الأمريكية، وهي فجوة تحدث مرة كل 270 سنة وفق دراسة لناسا 🌀 (بدون صوت) #أعاصير #أرشيف\nالمصدر: NASA",
+   "title": "من الأرشيف، مايو 2016",
+   "text": "عشر سنوات دون وصول إعصار كبير إلى اليابسة الأمريكية، وهي فجوة تحدث مرة كل 270 سنة وفق دراسة لناسا 🌀 (بدون صوت)\n#أعاصير #أرشيف\nالمصدر: NASA",
+   "category": "environment",
+   "sourceUrl": "https://images.nasa.gov/details/GSFC_20160527_Hurricanes_m12251_Drought2016",
    "durationMs": 54000,
-   "createdAt": 1797343200000
+   "createdAt": 1797044400000
   }
  ]
 }

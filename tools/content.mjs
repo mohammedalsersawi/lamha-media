@@ -1,4 +1,4 @@
-// The demo content: 30 fictional accounts and the 50 videos they post.
+// The demo content: 50 fictional accounts and the 100 videos they post.
 // Captions only state what the video or its official description says.
 
 const demo = (text) => `حساب تجريبي · ${text}`;
@@ -22,7 +22,7 @@ export const accounts = [
   { username: 'taqs.alard', displayName: 'طقس الأرض', bio: demo('الأمطار والعواصف من الأقمار الصناعية 🌧️') },
   { username: 'munakh.bebasata', displayName: 'مناخ ببساطة', bio: demo('أرقام المناخ بدون تعقيد 🌡️') },
   { username: 'awasef', displayName: 'عواصف', bio: demo('علم الأعاصير 🌀') },
-  { username: 'tabaqat.ozone', displayName: 'طبقة الأوزون', bio: demo('درع الأرض 🛡️') },
+  { username: 'tabaqat.ozone', displayName: 'الأوزون والجليد', bio: demo('أخبار القطب الجنوبي 🛡️') },
   { username: 'handasat.sawarikh', displayName: 'هندسة الصواريخ', bio: demo('كيف تُبنى الصواريخ 🚀') },
   { username: 'kimya.alwan', displayName: 'كيمياء الألوان', bio: demo('تفاعلات تغيّر لونها 🧪') },
   { username: 'maadan.ghalium', displayName: 'معدن الغاليوم', bio: demo('معدن يذوب في اليد 💧') },
@@ -34,13 +34,34 @@ export const accounts = [
   { username: 'maaden', displayName: 'معادن', bio: demo('معادن بسلوك غير متوقع 🔩') },
   { username: 'harara.haraka', displayName: 'حرارة وحركة', bio: demo('عندما تتحول الحرارة إلى حركة 🔥') },
   { username: 'kharaet.fadaa', displayName: 'خرائط الفضاء', bio: demo('خرائط لعوالم أخرى 🗺️') },
+  { username: 'yawm.artemis', displayName: 'رحلة أرتميس 2', bio: demo('الطريق إلى القمر لحظة بلحظة 🚀') },
+  { username: 'awdat.artemis', displayName: 'العودة إلى الأرض', bio: demo('كيف يعود الرواد بسلام 🪂') },
+  { username: 'qumrat.orion', displayName: 'داخل أوريون', bio: demo('من مقصورة القيادة 🧑‍✈️') },
+  { username: 'masar.qamar', displayName: 'مسار القمر', bio: demo('خرائط الرحلة ومراحلها 🌗') },
+  { username: 'mujaz.fadaa', displayName: 'موجز الفضاء', bio: demo('أخبار قصيرة كل أسبوع 🗞️') },
+  { username: 'hayat.mahatta', displayName: 'الحياة على المحطة', bio: demo('يوم عادي في مكان غير عادي 🛰️') },
+  { username: 'jaleed.qutb', displayName: 'جليد القطبين', bio: demo('ما الذي يحدث للجليد؟ 🧊') },
+  { username: 'taqniya.nas', displayName: 'تقنية للناس', bio: demo('أبحاث تخدم حياتنا اليومية 🛠️') },
+  { username: 'qamar.europa', displayName: 'قمر أوروبا', bio: demo('محيط تحت الجليد حول المشتري 🌊') },
+  { username: 'sath.mirrikh', displayName: 'على سطح المريخ', bio: demo('لحظات تاريخية من الكوكب الأحمر 🚁') },
+  { username: 'aswat.mirrikh', displayName: 'أصوات المريخ', bio: demo('ضع السماعات واستمع 🎧') },
+  { username: 'ikhtibarat', displayName: 'اختبارات', bio: demo('نجرّب على الأرض أولًا 💦') },
+  { username: 'kawakib.baeeda', displayName: 'كواكب بعيدة', bio: demo('عوالم في أطراف الخريطة 🪐') },
+  { username: 'tasadum.nujum', displayName: 'تصادمات كونية', bio: demo('عندما تلتقي النجوم والمجرات 💥') },
+  { username: 'jeeran.shams', displayName: 'جيران الشمس', bio: demo('عطارد والمذنبات ☄️') },
+  { username: 'nazra.madar', displayName: 'نظرة من المدار', bio: demo('ما تراه الأقمار الصناعية 🌍') },
+  { username: 'daw.juzayat', displayName: 'ضوء وجزيئات', bio: demo('من أول جزيء إلى أشعة الليزر 🔦') },
+  { username: 'majal.maghnati', displayName: 'مجال مغناطيسي', bio: demo('نرى ما لا يُرى 🧭') },
+  { username: 'qatarat', displayName: 'قطرات', bio: demo('السوائل بالتصوير البطيء 💧') },
+  { username: 'taht.adasa', displayName: 'تحت العدسة', bio: demo('أشياء صغيرة عن قرب 🔬') },
 ];
 
 // Newest first. `file` is the name in originals/. `mute` drops the sound: the background
 // music of these Goddard videos could not be checked, and NASA says some of it is licensed.
+// `coverAt` picks the cover's place in the video, from 0 to 1, when the usual one is dark.
 // `skipCard` cuts the title card at the start, up to the end of the black gap after it.
 // The Kennedy Space Center cards show an employee's name and phone number.
-export const videos = [
+const first = [
   { file: 'nasa-roman-space-telescope-processing-at-phsf.mp4', account: 'ayn.telescope', skipCard: true, caption: 'أغسطس 2026: تلسكوب «نانسي غريس رومان» بعد تثبيته على القطعة التي تصله بالصاروخ. مجال رؤيته أوسع من هابل بأكثر من 100 مرة 🔭 #تلسكوب_رومان #أخبار_الفضاء' },
   { file: 'nasa-orion-camera-view-of-artemis-ii-liftoff.mp4', account: 'madar.akhbar', caption: 'إقلاع أرتميس 2 كما صوّرته كاميرا على مركبة أوريون، 1 أبريل 2026. أربعة رواد في رحلة تقارب 10 أيام حول القمر 🚀 #أرتميس #أخبار_الفضاء' },
   { file: 'wm-briggs-rauscher-reaction.webm', account: 'kimya.alwan', caption: 'تفاعل بريغز–راوشر: محلول يغيّر لونه ذهابًا وإيابًا من تلقاء نفسه. من التفاعلات المتذبذبة القليلة المعروفة 🧪 #كيمياء #تجارب' },
@@ -76,7 +97,7 @@ export const videos = [
   { file: 'nasa-sls-built-to-explore-020922-v5-0077.mp4', account: 'rihlat.qamar', caption: 'صاروخ SLS الذي بُني لإرسال البشر إلى القمر وما بعده 🌙 (فيديو من فبراير 2022) #أرتميس #صواريخ' },
   { file: 'nasa-t-60-seconds-with-jessica-meir.mp4', account: 'yawmiyat.raed', caption: '60 ثانية من الأسئلة السريعة مع رائدة الفضاء جيسيكا مير قبل انطلاقها إلى المحطة الدولية عام 2019 ⏱️ (بالإنجليزية) #رواد_الفضاء #محطة_الفضاء' },
   { file: 'wm-2023-ozone-hole-update.webm', account: 'tabaqat.ozone', mute: true, caption: 'ثقب الأوزون فوق القطب الجنوبي بلغ 26 مليون كم² في 21 سبتمبر 2023، وهو في المرتبة 16 من حيث الحجم منذ 1979 🛡️ (بدون صوت) #أوزون #مناخ' },
-  { file: 'nasa-space-is-spicier-peppers-growing-on-station.mp4', account: 'mazraat.fadaa', skipCard: true, caption: 'يوليو 2021: بدء زراعة 48 بذرة فلفل حار على المحطة الدولية، من أطول تجارب النبات هناك 🌶️ #محطة_الفضاء #نباتات' },
+  { file: 'nasa-space-is-spicier-peppers-growing-on-station.mp4', account: 'mazraat.fadaa', caption: 'يوليو 2021: بدء زراعة 48 بذرة فلفل حار على المحطة الدولية، من أطول تجارب النبات هناك 🌶️ #محطة_الفضاء #نباتات' },
   { file: 'wm-barking-dog-reaction.webm', account: 'tafaul', caption: 'تفاعل «الكلب النابح» بين ثاني كبريتيد الكربون وأكسيد النيتروجين. ⚠️ مواد خطرة، للمشاهدة فقط #كيمياء #تجارب' },
   { file: 'nasa-is-nasa-mining-asteroids-we-asked-a-nasa-expert.mp4', account: 'rased.samaa', caption: 'هل تُعدِّن ناسا الكويكبات؟ الجواب: لا، لكنها تدرسها، وقد يفيد هذا العلم البشر مستقبلًا ⛏️ (بالإنجليزية) #كويكبات #علوم' },
   { file: 'nasa-scientists-uncover-origins-of-dynamic-jets-on-sun-.mp4', account: 'an.alshams', mute: true, caption: 'نفاثات على سطح الشمس كما رصدها القمر IRIS. قد يصل عددها إلى 10 ملايين في اللحظة الواحدة ☀️ (بدون صوت) #الشمس #علوم' },
@@ -92,3 +113,59 @@ export const videos = [
   { file: 'nasa-nasa-calculates-matthew-s-heavy-rains-close-up.mp4', account: 'taqs.alard', mute: true, caption: 'من الأرشيف، 2016: تقدير أمطار الإعصار ماثيو خلال سبعة أيام من بيانات الأقمار الصناعية 🌧️ (بدون صوت) #أعاصير #أرشيف' },
   { file: 'nasa-ten-year-gap-in-major-hurricanes-continues-drought.mp4', account: 'awasef', mute: true, caption: 'من الأرشيف، مايو 2016: عشر سنوات دون وصول إعصار كبير إلى اليابسة الأمريكية، وهي فجوة تحدث مرة كل 270 سنة وفق دراسة لناسا 🌀 (بدون صوت) #أعاصير #أرشيف' },
 ];
+
+const second = [
+  { file: 'nasa-nasa-minute-dec-4-2026.mp4', account: 'mujaz.fadaa', caption: 'دقيقة ناسا، 4 ديسمبر 2026: إمدادات جديدة للمحطة، ومرور يوروبا كليبر قرب الأرض، وتجربة اتصالات كمّية 📰 (بالإنجليزية) #أخبار_الفضاء #ناسا' },
+  { file: 'nasa-artemis-ii-parachutes-at-splashdown.mp4', account: 'awdat.artemis', caption: 'المظلات الثلاث لمركبة أوريون لحظة الهبوط في المحيط الهادئ، 10 أبريل 2026 🪂 #أرتميس #أخبار_الفضاء' },
+  { file: 'wm-swallowing-the-magnet.webm', account: 'hadiqat.kimya', caption: 'معجون مغناطيسي يبتلع مغناطيسًا كاملًا! استغرق الأمر نحو 40 دقيقة في الواقع 🧲 #مغناطيس #تجارب' },
+  { file: 'nasa-artemis-ii-trans-lunar-injection.mp4', account: 'yawm.artemis', caption: 'رائدة الفضاء كريستينا كوك تشرح المناورة التي ترسل أوريون نحو القمر، أبريل 2026 🌙 (بالإنجليزية) #أرتميس #أخبار_الفضاء' },
+  { file: 'nasa-artemis-ii-science-avatar-vertical-video.mp4', account: 'mujaz.fadaa', caption: 'شرائح تحمل خلايا من رواد أرتميس 2 ترافقهم حول القمر لدراسة أثر الإشعاع على الصحة 🧬 (بالإنجليزية) #أرتميس #أخبار_العلوم' },
+  { file: 'wm-gw170817-last-dance-of-neutron-star-pair.webm', account: 'tasadum.nujum', caption: 'الرقصة الأخيرة لنجمين نيوترونيين قبل اندماجهما (محاكاة). في الواقع يحدث ذلك في أقل من جزء من مئة من الثانية 💥 #نجوم #علوم' },
+  { file: 'nasa-artemis-ii-upper-stage-separation.mp4', account: 'yawm.artemis', caption: 'انفصال المرحلة العليا للصاروخ عن أوريون، 1 أبريل 2026. استُخدمت بعدها هدفًا للتدريب على المناورة 🛰️ #أرتميس #أخبار_الفضاء' },
+  { file: 'nasa-piloting-orion-during-artemis-ii.mp4', account: 'qumrat.orion', caption: 'فيكتور غلوفر يتحدث عن قيادة أوريون يدويًا، وهي أول مرة يقودها إنسان في الفضاء 🧑‍✈️ (بالإنجليزية) #أرتميس #رواد_الفضاء' },
+  { file: 'nasa-is-polar-ice-melting-we-asked-a-nasa-expert.mp4', account: 'jaleed.qutb', caption: 'هل يذوب جليد القطبين؟ نعم، وهو المساهم الأول في ارتفاع مستوى البحر 🧊 (أغسطس 2026، بالإنجليزية) #مناخ #علوم' },
+  { file: 'wm-slow-motion-splash-2022-nov-24.webm', account: 'qatarat', caption: 'ماذا يحدث لحظة ارتطام الماء؟ رذاذ بالتصوير البطيء 💧 #فيزياء #تصوير_بطيء' },
+  { file: 'nasa-artemis-ii-crew-module-and-service-module-separati.mp4', account: 'awdat.artemis', caption: 'انفصال وحدة الطاقم عن وحدة الخدمة قبل دخول الغلاف الجوي، 10 أبريل 2026 🌏 #أرتميس #أخبار_الفضاء' },
+  { file: 'nasa-artemis-ii-lunar-flyby-visualization-for-april-1-l.mp4', account: 'masar.qamar', mute: true, caption: 'محاكاة لما يراه رواد أرتميس 2 من النافذة أثناء مرورهم حول القمر 🌗 (بدون صوت) #أرتميس #القمر' },
+  { file: 'wm-magnet-nail-chain.webm', account: 'maghnatis', caption: 'سلسلة مسامير يحملها مغناطيس واحد 🧲 #مغناطيس #فيزياء' },
+  { file: 'nasa-artemis-ii-crew-install-sd-card-into-zero-g-indica.mp4', account: 'qumrat.orion', skipCard: true, caption: 'رواد أرتميس 2 يضعون بطاقة ذاكرة داخل الدمية التي تطفو عند انعدام الوزن 🧸 (مارس 2026) #أرتميس #رواد_الفضاء' },
+  { file: 'nasa-how-do-astronauts-unwind-in-space.mp4', account: 'hayat.mahatta', caption: 'كيف يرتاح رواد الفضاء بعد يوم عمل طويل؟ 🎶 (ديسمبر 2025، بالإنجليزية) #محطة_الفضاء #رواد_الفضاء' },
+  { file: 'wm-flying-past-pluto.webm', account: 'kawakib.baeeda', mute: true, caption: 'مرور قرب بلوتو: رسوم مصنوعة من صور حقيقية التقطتها نيو هورايزونز في يوليو 2015 🪐 (بدون صوت) #بلوتو #علوم' },
+  { file: 'nasa-meet-europa-clipper-s-solar-array-wings.mp4', account: 'qamar.europa', caption: 'أجنحة شمسية يتجاوز امتدادها مع المركبة 30 مترًا، لأن ضوء الشمس عند المشتري ضعيف جدًا ☀️ (2024) #يوروبا_كليبر #علوم' },
+  { file: 'nasa-first-video-of-nasa-s-ingenuity-mars-helicopter-in.mp4', account: 'sath.mirrikh', caption: 'أول طيران آلي مضبوط على كوكب آخر: المروحية إنجينويتي، 19 أبريل 2021 🚁 #المريخ #أرشيف' },
+  { file: 'wm-neodymium-magnet-repels-a-toothpick.webm', account: 'taht.adasa', caption: 'عود أسنان خشبي يتنافر مع قطبي مغناطيس قوي! 🪵 #مغناطيس #فيزياء' },
+  { file: 'nasa-how-do-astronauts-exercise-in-space.mp4', account: 'hayat.mahatta', caption: 'ساعتان من الرياضة يوميًا: هكذا يحافظ رواد المحطة على صحتهم 🏋️ (يناير 2025، بالإنجليزية) #محطة_الفضاء #صحة' },
+  { file: 'nasa-artemis-ii-stacking-booster-segment-transport-from.mp4', account: 'masar.qamar', skipCard: true, caption: 'نقل جزء من معزّز صاروخ أرتميس 2 إلى مبنى التجميع بالتصوير المتسارع، نوفمبر 2024 🚚 #أرتميس #صواريخ' },
+  { file: 'wm-cartwheel-galaxy-simulation.webm', account: 'tasadum.nujum', mute: true, caption: 'كيف تكوّنت مجرة العجلة؟ محاكاة حاسوبية 🌌 (بدون صوت) #مجرات #علوم' },
+  { file: 'nasa-nasa-s-perseverance-rover-captures-puff-whir-zap-s.mp4', account: 'aswat.mirrikh', caption: 'رياح ومروحية وطلقات ليزر: أصوات حقيقية سجّلها ميكروفون على المريخ 🎧 #المريخ #علوم' },
+  { file: 'nasa-europa-clipper-moves-into-jpl-s-space-simulator.mp4', account: 'qamar.europa', caption: 'إدخال يوروبا كليبر إلى غرفة تحاكي الفضاء بارتفاع 26 مترًا تقريبًا (تصوير متسارع، 2024) 🛰️ #يوروبا_كليبر #هندسة' },
+  { file: 'wm-ph-em-mf-demo-70013a-v0130-3d-magnetic-field-demon.webm', account: 'majal.maghnati', caption: 'عشرات الإبر الصغيرة ترسم شكل المجال حول المغناطيس بالأبعاد الثلاثة 🧭 #مغناطيس #فيزياء' },
+  { file: 'nasa-rotor-test-high-speed-video-of-ice-shed.mp4', account: 'ajniha.tayaran', coverAt: 0.6, caption: 'الجليد يتراكم على شفرات تدور ثم يتطاير عنها، بالتصوير عالي السرعة ❄️ (2023) #طيران #تصوير_بطيء' },
+  { file: 'nasa-nasa-s-perseverance-rover-lands-successfully-on-ma.mp4', account: 'sath.mirrikh', caption: 'لحظة تأكيد هبوط بيرسيفيرانس على المريخ، 18 فبراير 2021 🎉 #المريخ #أرشيف' },
+  { file: 'wm-bepicolombo-s-second-mercury-flyby.webm', account: 'jeeran.shams', mute: true, caption: 'عطارد عن قرب: 56 صورة التقطتها بيبي كولومبو أثناء مرورها الثاني، 23 يونيو 2022 ☿️ (بدون صوت) #عطارد #علوم' },
+  { file: 'nasa-flow-boiling-and-condensation-experiment-fbce.mp4', account: 'harara.haraka', caption: 'هكذا يغلي السائل في تجربة على المحطة الدولية: فقاعات صغيرة تكبر حتى تملأ القناة 🫧 (2022) #فيزياء #محطة_الفضاء' },
+  { file: 'wm-superwalking-droplet-webm-480p-vp9-1.webm', account: 'qatarat', caption: 'قطرة «تمشي» فوق سطح سائل مهتز، بالتصوير عالي السرعة 🚶 #فيزياء #تصوير_بطيء' },
+  { file: 'nasa-nasa-drop-test-of-orion-spacecraft-for-crewed-arte.mp4', account: 'ikhtibarat', caption: 'إسقاط نموذج من أوريون يزن أكثر من 6 أطنان في حوض ماء لاختبار الهبوط 💦 (2021) #أرتميس #هندسة' },
+  { file: 'nasa-artemis-spacecraft-launch-abort-simulated-by-nasa.mp4', account: 'handasat.sawarikh', caption: 'ماذا لو حدث خطر عند الإطلاق؟ محاكاة نظام النجاة الذي يسحب المركبة بعيدًا 🧯 (2021) #أرتميس #هندسة' },
+  { file: 'nasa-tess-discovers-its-tiniest-world-to-date-l-98-59b.mp4', account: 'kawakib.baeeda', mute: true, caption: 'L 98-59b: كوكب حجمه بين المريخ والأرض، وكان أصغر ما اكتشفه القمر TESS حتى 2019 🪐 (رسم تخيلي، بدون صوت) #كواكب #علوم' },
+  { file: 'wm-ph-em-in-demo-70029a-v0121-suspended-magnet-and-ri.webm', account: 'majal.maghnati', caption: 'مغناطيس معلّق وحلقات معدنية: تجربة لقانون لنز 🔁 #مغناطيس #فيزياء' },
+  { file: 'nasa-nasa-s-perseverance-rover-s-first-360-view-of-mars.mp4', account: 'layl.mirrikh', caption: 'أول مشهد 360 درجة من موقع هبوط بيرسيفيرانس في فوهة جيزيرو، فبراير 2021 🔴 #المريخ #أرشيف' },
+  { file: 'nasa-first-likely-marsquake-heard-by-nasa-s-insight.mp4', account: 'aswat.mirrikh', caption: 'هكذا «سمعنا» أول زلزال مرجّح على المريخ، 6 أبريل 2019 🎧 #المريخ #زلازل' },
+  { file: 'nasa-how-new-nasa-tech-could-help-fight-fires.mp4', account: 'taqniya.nas', caption: 'طائرات مسيّرة تساعد في مكافحة حرائق الغابات: مشروع STEReO 🔥 (2021، بالإنجليزية) #تقنية #مسيرات' },
+  { file: 'wm-heat-demagnetize.webm', account: 'maaden', caption: 'ماذا تفعل الحرارة بالمغناطيس؟ شاهد متى يفقد قوته 🔥 #مغناطيس #معادن' },
+  { file: 'nasa-the-universe-s-first-molecule-is-found-at-last.mp4', account: 'daw.juzayat', caption: 'العثور أخيرًا على أول نوع من الجزيئات تكوّن في الكون: هيدريد الهيليوم ⚛️ (2019) #كيمياء #علوم' },
+  { file: 'nasa-nasa-s-view-of-pine-island-glacier-s-latest-iceber.mp4', account: 'tabaqat.ozone', mute: true, caption: 'جبل جليدي ضخم ينفصل عن نهر باين آيلاند في القطب الجنوبي 🧊 (2018، بدون صوت) #جليد #مناخ' },
+  { file: 'nasa-nasa-s-drone-traffic-management-system-completes-f.mp4', account: 'robotat.bahr', caption: 'كيف تطير مئات المسيّرات بأمان في سماء المدينة؟ نظام لإدارة حركتها 🚦 (2021، بالإنجليزية) #مسيرات #تقنية' },
+  { file: 'wm-orze-sek-z-mno-stwem-pe-cherztko-w.webm', account: 'taht.adasa', caption: 'كائن وحيد الخلية من الهدبيات تحت المجهر 🔬 #مجهر #أحياء' },
+  { file: 'nasa-icesat-2-measures-sea-ice-thickness.mp4', account: 'jaleed.qutb', mute: true, caption: 'كيف يقيس قمر صناعي سماكة جليد البحر؟ عُشر الجليد تقريبًا فقط يظهر فوق الماء 🛰️ (2018، بدون صوت) #جليد #علوم' },
+  { file: 'wm-supercontinuum-for-gradually-increasing-laser-inte.ogv', account: 'daw.juzayat', caption: 'ليزر يدخل أليافًا بصرية فيخرج طيفًا واسعًا من الألوان كلما زادت شدته 🌈 #ليزر #فيزياء' },
+  { file: 'nasa-testing-air-taxis-drones-and-more-with-nasa-s-mult.mp4', account: 'taqniya.nas', caption: 'اختبار تصاميم التاكسي الطائر في نفق الرياح 🚕 (2019، بالإنجليزية) #طيران #تقنية' },
+  { file: 'wm-fly-over-dwarf-planet-ceres.webm', account: 'kharaet.fadaa', skipCard: true, mute: true, caption: 'تحليق فوق الكوكب القزم سيريس من صور المركبة دون 🌑 (بدون صوت) #سيريس #خرائط' },
+  { file: 'nasa-sea-level-rise-accelerates-over-time.mp4', account: 'nazra.madar', mute: true, caption: 'ارتفاع البحار يتسارع: قد يبلغ 65 سم بحلول 2100 وفق دراسة لبيانات 25 سنة 🌊 (2018، بدون صوت) #مناخ #بحار' },
+  { file: 'nasa-one-water-powered-nasa-spacecraft-commands-another.mp4', account: 'ikhtibarat', caption: 'قمران صناعيان بحجم علبة مناديل يتحدثان معًا، والدفع بالماء! 💧 (رسوم متحركة، 2019) #أقمار_صناعية #تقنية' },
+  { file: 'wm-comet-ison-being-destroyed-by-the-sun.webm', account: 'jeeran.shams', mute: true, caption: 'المذنب آيسون وهو يتفكك قرب الشمس، كما رصده المرصد SOHO ☄️ (بدون صوت) #مذنبات #الشمس' },
+  { file: 'nasa-solar-highlights-of-2018.mp4', account: 'nazra.madar', mute: true, caption: 'نموذج ثلاثي الأبعاد لانفجار شمسي وموجته الصادمة، مبني على رصد ثلاثة أقمار صناعية ☀️ (بدون صوت) #الشمس #طقس_الفضاء' },
+];
+
+// The two halves take turns, so one account or subject does not fill the feed.
+export const videos = second.flatMap((v, i) => (first[i] ? [v, first[i]] : [v]));

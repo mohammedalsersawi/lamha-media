@@ -73,7 +73,7 @@ async function convert(v) {
   const info = await probe(video);
   const seconds = Number(info.format.duration);
   if (!existsSync(thumb)) {
-    await run('ffmpeg', ['-y', '-v', 'error', '-ss', String(seconds * 0.3), '-i', video, '-vf', "thumbnail=60,scale='min(540,iw)':-2", '-frames:v', '1', '-q:v', '4', thumb]);
+    await run('ffmpeg', ['-y', '-v', 'error', '-ss', String(seconds * (v.coverAt ?? 0.3)), '-i', video, '-vf', "thumbnail=60,scale='min(540,iw)':-2", '-frames:v', '1', '-q:v', '4', thumb]);
   }
   const { width, height } = info.streams.find((s) => s.codec_type === 'video');
   return { id, seconds, width, height, bytes: statSync(video).size, sound: info.streams.some((s) => s.codec_type === 'audio') };
@@ -91,7 +91,25 @@ await Promise.all(
 );
 
 // ---------- Catalog and credits ----------
-const START = Date.parse('2026-12-23T18:00:00Z');
+const CATEGORY = Object.fromEntries(
+  Object.entries({
+    environment: ['munakh.bebasata', 'awasef', 'tabaqat.ozone', 'taqs.alard', 'jaleed.qutb', 'nazra.madar'],
+    health: ['jism.fadaa', 'hayat.mahatta'],
+    technology: ['ajniha.tayaran', 'robotat.bahr', 'handasat.sawarikh', 'taqniya.nas', 'ikhtibarat', 'qamar.europa'],
+  }).flatMap(([category, names]) => names.map((name) => [name, category])),
+);
+
+/** Splits a caption into a headline (its first sentence) and the rest, for the app's separate fields. */
+function headline(caption, credit) {
+  const [body, ...tags] = caption.split(/(?=#)/);
+  const end = [...body.matchAll(/[.؟!:](?=\s)|،(?=\s)/g)].map((m) => m.index).find((i) => i >= 14 && i <= 95);
+  const first = (end === undefined ? body : body.slice(0, body[end] === '؟' || body[end] === '!' ? end + 1 : end)).trim();
+  const title = first.length <= 100 ? first : `${first.slice(0, 98).replace(/\s+\S*$/, '')}…`;
+  const rest = end === undefined ? (first.length <= 100 ? '' : body.trim()) : body.slice(end + 1).trim();
+  return { title, text: [rest, tags.join('').trim(), `المصدر: ${credit}`].filter(Boolean).join('\n') };
+}
+
+const START = Date.parse('2026-12-24T12:00:00Z');
 const catalog = {
   accounts: accounts.filter((a) => ready.some((v) => v.account === a.username)),
   videos: ready.map((v) => {
@@ -102,8 +120,11 @@ const catalog = {
       video: `videos/${r.id}.mp4`,
       thumbnail: `thumbnails/${r.id}.jpg`,
       caption: `${v.caption}\nالمصدر: ${sources.get(v.file).credit}`,
+      ...headline(v.caption, sources.get(v.file).credit),
+      category: CATEGORY[v.account] ?? 'science',
+      sourceUrl: sources.get(v.file).page,
       durationMs: Math.round(r.seconds * 1000),
-      createdAt: START - videos.indexOf(v) * 4 * 3_600_000, // Posted four hours apart.
+      createdAt: START - videos.indexOf(v) * 3 * 3_600_000, // Posted three hours apart.
     };
   }),
 };

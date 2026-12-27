@@ -44,7 +44,13 @@ async function download(source) {
       console.log(`${count}/${limit}  ${source.file}`);
       return;
     }
-    await sleep(error.includes('429') ? 15_000 : 3_000);
+    if (error.includes('429')) {
+      // Too many requests. Asking again too soon only makes the wait longer.
+      console.log(`${new URL(source.download).host} asks for a pause: waiting 11 minutes`);
+      await sleep(11 * 60_000);
+    } else {
+      await sleep(3_000);
+    }
   }
   failed.push(`${source.file}: ${error}`);
 }
@@ -60,7 +66,7 @@ async function line(queue, pause) {
 }
 const nasa = list.filter((s) => s.download.includes('nasa.gov'));
 const commons = list.filter((s) => !s.download.includes('nasa.gov'));
-await Promise.all([line(nasa, 0), line(nasa, 0), line(nasa, 0), line(nasa, 0), line(commons, 1200)]);
+await Promise.all([line(nasa, 0), line(nasa, 0), line(nasa, 0), line(nasa, 0), line(commons, 8000)]);
 
 console.log(failed.length ? `Not finished, run it again:\n${failed.join('\n')}` : `Done: ${count} videos. Next: node tools/build.mjs`);
 process.exitCode = failed.length ? 1 : 0;
